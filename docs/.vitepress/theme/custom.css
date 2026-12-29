@@ -69,3 +69,6 @@ body { font-size: 16px; }
 .home-hero p { color: #556677; font-size: 16px; margin: 0; }
 
 .vp-doc div[class*='language-'] { border: 1px solid #dcdab8; }
+
+.VPFooter a { color: #223472; text-decoration: none; }
+.VPFooter a:hover { color: #D03500; text-decoration: underline; }
