@@ -4,7 +4,8 @@ import { useData, useRoute, withBase } from 'vitepress'
 import { reader, type Chapter } from '../reader'
 import ChapterBlock from './ChapterBlock.vue'
 
-const { theme, page } = useData()
+const { theme, page, lang, site } = useData()
+const isEn = computed(() => lang.value.startsWith('en'))
 const route = useRoute()
 const sentinel = ref<HTMLElement | null>(null)
 const loading = ref(false)
@@ -17,8 +18,9 @@ const norm = (p: string) => decodeURI(p).replace(/\.html$/, '').replace(/\/index
 
 // 当前工具的章节顺序（来自自动生成的侧边栏：概览 + 各章）
 const chain = computed<{ link: string; text: string }[]>(() => {
-  const tool = page.value.relativePath.split('/')[0]
-  const sb = (theme.value.sidebar || {})[`/${tool}/`]
+  const parts = page.value.relativePath.split('/')
+  const key = parts[0] === 'en' ? `/en/${parts[1]}/` : `/${parts[0]}/`
+  const sb = (theme.value.sidebar || {})[key]
   if (!sb || !sb[0]) return []
   return sb[0].items || []
 })
@@ -77,7 +79,7 @@ function setActive(link: string, title: string) {
   const target = norm(link)
   if (norm(location.pathname) !== target) {
     history.replaceState(history.state, '', link)
-    document.title = `${title} | AI 工具教程`
+    document.title = `${title} | ${site.value.title}`
   }
   document.querySelectorAll('.VPSidebar .VPSidebarItem.is-link').forEach((item) => {
     const a = item.querySelector('a.VPLink') as HTMLAnchorElement | null
@@ -172,8 +174,8 @@ onUnmounted(() => {
   <div class="cr-after">
     <ChapterBlock v-for="ch in reader.after" :key="ch.link" :ch="ch" />
     <div ref="sentinel" class="cr-sentinel" />
-    <div v-if="loading" class="cr-loading">正在载入下一章…</div>
-    <div v-else-if="startIndex >= 0 && startIndex + reader.after.length + 1 >= chain.length" class="cr-end">— 全书完 —</div>
+    <div v-if="loading" class="cr-loading">{{ isEn ? 'Loading next chapter…' : '正在载入下一章…' }}</div>
+    <div v-else-if="startIndex >= 0 && startIndex + reader.after.length + 1 >= chain.length" class="cr-end">{{ isEn ? '— The End —' : '— 全书完 —' }}</div>
   </div>
 </template>
 

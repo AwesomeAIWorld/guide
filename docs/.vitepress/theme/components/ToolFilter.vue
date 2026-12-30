@@ -1,16 +1,23 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { withBase } from 'vitepress'
-import { data as tools } from '../tools.data'
+import { withBase, useData } from 'vitepress'
+import { data as allTools } from '../tools.data'
+
+const { lang } = useData()
+const en = computed(() => lang.value.startsWith('en'))
+const t = computed(() => en.value
+  ? { all: 'All', ph: 'Filter by tool name or keyword, e.g. coding, agent', count: (n: number) => `${n} tool${n === 1 ? '' : 's'}`, empty: 'No matching tools. Try another keyword.' }
+  : { all: '全部', ph: '输入工具名或关键词筛选，例如：编程、写作', count: (n: number) => `共 ${n} 个工具`, empty: '没有匹配的工具，换个关键词试试。' })
+const tools = computed(() => allTools.filter((x) => x.lang === (en.value ? 'en' : 'zh')))
 
 const keyword = ref('')
-const category = ref('全部')
-const categories = computed(() => ['全部', ...Array.from(new Set(tools.map((t) => t.category)))])
+const category = ref('')
+const categories = computed(() => ['', ...Array.from(new Set(tools.value.map((x) => x.category)))])
 
 const list = computed(() => {
   const k = keyword.value.trim().toLowerCase()
-  return tools.filter((t) => {
-    if (category.value !== '全部' && t.category !== category.value) return false
+  return tools.value.filter((t) => {
+    if (category.value && t.category !== category.value) return false
     if (!k) return true
     return [t.title, t.description, t.vendor, ...t.tags].join(' ').toLowerCase().includes(k)
   })
@@ -20,25 +27,25 @@ const list = computed(() => {
 <template>
   <div class="tool-filter">
     <div class="filter-bar">
-      <input v-model="keyword" class="search" type="search" placeholder="输入工具名或关键词筛选，例如：编程、写作" />
+      <input v-model="keyword" class="search" type="search" :placeholder="t.ph" />
       <div class="cats">
-        <button v-for="c in categories" :key="c" :class="['cat', { active: c === category }]" @click="category = c">{{ c }}</button>
+        <button v-for="c in categories" :key="c" :class="['cat', { active: c === category }]" @click="category = c">{{ c || t.all }}</button>
       </div>
     </div>
 
-    <p class="count">共 {{ list.length }} 个工具</p>
+    <p class="count">{{ t.count(list.length) }}</p>
 
     <ul class="cards">
-      <li v-for="t in list" :key="t.slug" class="card">
-        <a :href="withBase(t.url)">
-          <h3>{{ t.title }}</h3>
-          <p class="meta">{{ t.category }}<span v-if="t.vendor"> · {{ t.vendor }}</span></p>
-          <p class="desc">{{ t.description }}</p>
-          <p class="tags"><span v-for="tag in t.tags" :key="tag">#{{ tag }}</span></p>
+      <li v-for="item in list" :key="item.slug" class="card">
+        <a :href="withBase(item.url)">
+          <h3>{{ item.title }}</h3>
+          <p class="meta">{{ item.category }}<span v-if="item.vendor"> · {{ item.vendor }}</span></p>
+          <p class="desc">{{ item.description }}</p>
+          <p class="tags"><span v-for="tag in item.tags" :key="tag">#{{ tag }}</span></p>
         </a>
       </li>
     </ul>
-    <p v-if="!list.length" class="empty">没有匹配的工具，换个关键词试试。</p>
+    <p v-if="!list.length" class="empty">{{ t.empty }}</p>
   </div>
 </template>
 

@@ -18,25 +18,23 @@ function readTitle(file: string): string {
   return h1 ? h1[1].trim() : path.basename(file, '.md')
 }
 
-// 侧边栏按工具目录自动生成：docs/<工具>/index.md 为概览，其余 .md 按文件名排序作为章节
-function buildSidebar() {
+// 侧边栏按工具目录自动生成：<locale>/<工具>/index.md 为概览，其余 .md 按文件名排序作为章节
+function buildSidebar(prefix: '' | 'en', overview: string) {
   const sidebar: Record<string, any[]> = {}
-  for (const dir of fs.readdirSync(docsDir, { withFileTypes: true })) {
-    if (!dir.isDirectory() || dir.name.startsWith('.') || dir.name === 'public') continue
-    const toolDir = path.join(docsDir, dir.name)
+  const base = prefix ? path.join(docsDir, prefix) : docsDir
+  if (!fs.existsSync(base)) return sidebar
+  for (const dir of fs.readdirSync(base, { withFileTypes: true })) {
+    if (!dir.isDirectory() || dir.name.startsWith('.') || dir.name === 'public' || dir.name === 'en') continue
+    const toolDir = path.join(base, dir.name)
     const indexFile = path.join(toolDir, 'index.md')
     if (!fs.existsSync(indexFile)) continue
+    const root = prefix ? `/${prefix}/${dir.name}/` : `/${dir.name}/`
     const chapters = fs
       .readdirSync(toolDir)
       .filter((f) => f.endsWith('.md') && f !== 'index.md')
       .sort()
-      .map((f) => ({ text: readTitle(path.join(toolDir, f)), link: `/${dir.name}/${f.replace(/\.md$/, '')}` }))
-    sidebar[`/${dir.name}/`] = [
-      {
-        text: readTitle(indexFile),
-        items: [{ text: '概览', link: `/${dir.name}/` }, ...chapters]
-      }
-    ]
+      .map((f) => ({ text: readTitle(path.join(toolDir, f)), link: `${root}${f.replace(/\.md$/, '')}` }))
+    sidebar[root] = [{ text: readTitle(indexFile), items: [{ text: overview, link: root }, ...chapters] }]
   }
   return sidebar
 }
@@ -50,14 +48,45 @@ export default defineConfig({
   appearance: false,
   head: [['link', { rel: 'icon', href: '/favicon.svg' }]],
   sitemap: { hostname: 'https://guide.ishelpful.com' },
+  locales: {
+    root: { label: '简体中文', lang: 'zh-CN' },
+    en: {
+      label: 'English',
+      lang: 'en-US',
+      link: '/en/',
+      title: 'AI Tool Guides',
+      description: 'Hands-on guides and tips for AI tools',
+      themeConfig: {
+        nav: [
+          { text: 'All tools', link: '/en/' },
+          { text: 'Contribute', link: '/en/contributing' },
+          { text: 'About', link: '/en/about' },
+          { text: 'GitHub', link: `https://github.com/${REPO}` }
+        ],
+        sidebar: buildSidebar('en', 'Overview'),
+        outline: { level: [2, 3], label: 'On this page' },
+        docFooter: { prev: 'Previous', next: 'Next' },
+        lastUpdated: { text: 'Last updated' },
+        returnToTopLabel: 'Back to top',
+        sidebarMenuLabel: 'Chapters',
+        darkModeSwitchLabel: 'Appearance',
+        langMenuLabel: 'Language',
+        footer: {
+          message: 'Articles are Markdown files on GitHub. Edits are welcome.',
+          copyright: '© 2026 guide.ishelpful.com'
+        }
+      }
+    }
+  },
   themeConfig: {
+    langMenuLabel: '切换语言',
     nav: [
       { text: '全部工具', link: '/' },
       { text: '参与贡献', link: '/contributing' },
       { text: '关于', link: '/about' },
       { text: 'GitHub', link: `https://github.com/${REPO}` }
     ],
-    sidebar: buildSidebar(),
+    sidebar: buildSidebar('', '概览'),
     editLink: {
       pattern: `https://github.com/${REPO}/edit/${BRANCH}/docs/:path`,
       text: 'Edit on GitHub'
@@ -74,6 +103,14 @@ export default defineConfig({
         translations: {
           button: { buttonText: '搜索教程', buttonAriaLabel: '搜索教程' },
           modal: { noResultsText: '没有找到相关结果', resetButtonTitle: '清除', footer: { selectText: '选择', navigateText: '切换', closeText: '关闭' } }
+        },
+        locales: {
+          en: {
+            translations: {
+              button: { buttonText: 'Search guides', buttonAriaLabel: 'Search guides' },
+              modal: { noResultsText: 'No results', resetButtonTitle: 'Clear', footer: { selectText: 'Select', navigateText: 'Navigate', closeText: 'Close' } }
+            }
+          }
         }
       }
     },
