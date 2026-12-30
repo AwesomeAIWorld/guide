@@ -95,7 +95,7 @@ tags: [对话, 多模态]
 **2. 在电脑上用 Git**
 
 ```bash
-git clone https://github.com/895377235/guide.git
+git clone https://github.com/AwesomeAIWorld/guide.git
 cd guide
 npm install
 npm run dev          # 本地预览 http://localhost:5173 ，保存即刷新
