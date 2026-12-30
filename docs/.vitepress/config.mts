@@ -54,6 +54,7 @@ export default defineConfig({
     nav: [
       { text: '全部工具', link: '/' },
       { text: '参与贡献', link: '/contributing' },
+      { text: '关于', link: '/about' },
       { text: 'GitHub', link: `https://github.com/${REPO}` }
     ],
     sidebar: buildSidebar(),
@@ -77,7 +78,7 @@ export default defineConfig({
       }
     },
     footer: {
-      message: '文章以 Markdown 托管在 GitHub，欢迎提交修改。<br>更多作品：<a href="https://1000.ishelpful.com" target="_blank" rel="noopener">1000.ishelpful.com</a> · X：<a href="https://x.com/AwesomeAIWorld" target="_blank" rel="noopener">@AwesomeAIWorld</a>',
+      message: '文章以 Markdown 托管在 GitHub，欢迎提交修改。',
       copyright: '© 2026 guide.ishelpful.com'
     }
   }

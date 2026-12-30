@@ -72,3 +72,7 @@ body { font-size: 16px; }
 
 .VPFooter a { color: #223472; text-decoration: none; }
 .VPFooter a:hover { color: #D03500; text-decoration: underline; }
+
+/* 连续阅读：隐藏文末的上一章/下一章与底部编辑栏，由章节无缝衔接代替 */
+.VPDocFooter { display: none !important; }
+html { overflow-anchor: none; }
