@@ -1,0 +1,84 @@
+# AI Tool Guides / AI 工具教程
+
+> Hands-on tutorials for AI tools, in Chinese and English. 各类 AI 工具的上手教程，中英双语。Source Markdown: https://github.com/AwesomeAIWorld/guide
+
+Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.txt
+
+## 中文
+
+### Grok Bot
+
+- [Grok Bot](https://guide.ishelpful.com/grok-bot/): xAI 推出的主动型 AI 队友，自带云端电脑，能替你跑腿办事、定时执行任务。
+- [Grok Bot 是什么](https://guide.ishelpful.com/grok-bot/01-what-is-grok-bot)
+- [快速上手](https://guide.ishelpful.com/grok-bot/02-get-started)
+- [创建和管理 Bot](https://guide.ishelpful.com/grok-bot/03-bots)
+- [给 Bot 派活：对话与协作](https://guide.ishelpful.com/grok-bot/04-chat)
+- [文件、成果与 Pages](https://guide.ishelpful.com/grok-bot/05-files-and-pages)
+- [连接应用与使用云端电脑](https://guide.ishelpful.com/grok-bot/06-apps-and-computer)
+- [技能与定时任务](https://guide.ishelpful.com/grok-bot/07-skills-and-routines)
+- [审批、隐私与 Vault](https://guide.ishelpful.com/grok-bot/08-approvals-and-vault)
+- [在 Slack、Teams、会议和 X 上用 Bot](https://guide.ishelpful.com/grok-bot/09-slack-teams-x)
+- [手机端](https://guide.ishelpful.com/grok-bot/10-mobile)
+- [团队 Bot](https://guide.ishelpful.com/grok-bot/11-team-bots)
+- [实用场景](https://guide.ishelpful.com/grok-bot/12-use-cases)
+- [常见问题](https://guide.ishelpful.com/grok-bot/13-faq)
+
+### Orca
+
+- [Orca](https://guide.ishelpful.com/orca/): 开源桌面 IDE，在相互隔离的 git worktree 中并排运行 Claude Code、Codex、Gemini CLI 等多个 AI 编程智能体。
+- [Orca 是什么](https://guide.ishelpful.com/orca/01-what-is-orca)
+- [Orca 下载安装](https://guide.ishelpful.com/orca/02-install)
+- [让 3 个 AI 工具同时赛马](https://guide.ishelpful.com/orca/03-race-agents)
+- [用好 worktree](https://guide.ishelpful.com/orca/04-worktrees)
+- [接入你的 AI 智能体](https://guide.ishelpful.com/orca/05-agents)
+- [Chat、终端与多窗格](https://guide.ishelpful.com/orca/06-workspace)
+- [逐行审阅 AI 改的代码](https://guide.ishelpful.com/orca/07-review-diff)
+- [提交代码与发 PR](https://guide.ishelpful.com/orca/08-commit-pr)
+- [内置浏览器与 Design Mode](https://guide.ishelpful.com/orca/09-browser)
+- [远程开发：SSH 与远程服务器](https://guide.ishelpful.com/orca/10-remote)
+- [Bots：配一个 AI 队友](https://guide.ishelpful.com/orca/11-bots)
+- [手机端：随时跟进智能体](https://guide.ishelpful.com/orca/12-mobile)
+- [Orca CLI 与自动化](https://guide.ishelpful.com/orca/13-cli)
+- [常见问题](https://guide.ishelpful.com/orca/14-faq)
+
+## English
+
+### Grok Bot
+
+- [Grok Bot](https://guide.ishelpful.com/en/grok-bot/): xAI's proactive AI teammate with its own cloud computer. It runs errands for you and executes tasks on a schedule.
+- [What is Grok Bot](https://guide.ishelpful.com/en/grok-bot/01-what-is-grok-bot)
+- [Get started](https://guide.ishelpful.com/en/grok-bot/02-get-started)
+- [Create and manage Bots](https://guide.ishelpful.com/en/grok-bot/03-bots)
+- [Give Bots work: chat and collaboration](https://guide.ishelpful.com/en/grok-bot/04-chat)
+- [Files, deliverables, and Pages](https://guide.ishelpful.com/en/grok-bot/05-files-and-pages)
+- [Connect apps and use the cloud computer](https://guide.ishelpful.com/en/grok-bot/06-apps-and-computer)
+- [Skills and routines](https://guide.ishelpful.com/en/grok-bot/07-skills-and-routines)
+- [Approvals, privacy, and Vault](https://guide.ishelpful.com/en/grok-bot/08-approvals-and-vault)
+- [Using the Bot in Slack, Teams, meetings, and X](https://guide.ishelpful.com/en/grok-bot/09-slack-teams-x)
+- [Mobile](https://guide.ishelpful.com/en/grok-bot/10-mobile)
+- [Team Bots](https://guide.ishelpful.com/en/grok-bot/11-team-bots)
+- [Use cases](https://guide.ishelpful.com/en/grok-bot/12-use-cases)
+- [FAQ](https://guide.ishelpful.com/en/grok-bot/13-faq)
+
+### Orca
+
+- [Orca](https://guide.ishelpful.com/en/orca/): An open-source desktop IDE that runs multiple AI coding agents such as Claude Code, Codex, and Gemini CLI side by side in isolated git worktrees.
+- [What is Orca](https://guide.ishelpful.com/en/orca/01-what-is-orca)
+- [Download and install Orca](https://guide.ishelpful.com/en/orca/02-install)
+- [Race 3 AI tools at once](https://guide.ishelpful.com/en/orca/03-race-agents)
+- [Working with worktrees](https://guide.ishelpful.com/en/orca/04-worktrees)
+- [Connect your AI agents](https://guide.ishelpful.com/en/orca/05-agents)
+- [Chat, terminals, and panes](https://guide.ishelpful.com/en/orca/06-workspace)
+- [Review AI code changes line by line](https://guide.ishelpful.com/en/orca/07-review-diff)
+- [Commit Code and Open a PR](https://guide.ishelpful.com/en/orca/08-commit-pr)
+- [Built-in Browser and Design Mode](https://guide.ishelpful.com/en/orca/09-browser)
+- [Remote Development: SSH and Remote Servers](https://guide.ishelpful.com/en/orca/10-remote)
+- [Bots: Get an AI Teammate](https://guide.ishelpful.com/en/orca/11-bots)
+- [Mobile: Keep Up with Your Agents Anywhere](https://guide.ishelpful.com/en/orca/12-mobile)
+- [Orca CLI and Automation](https://guide.ishelpful.com/en/orca/13-cli)
+- [FAQ](https://guide.ishelpful.com/en/orca/14-faq)
+
+## Optional
+
+- [关于](https://guide.ishelpful.com/about) · [About](https://guide.ishelpful.com/en/about)
+- [参与贡献](https://guide.ishelpful.com/contributing) · [Contributing](https://guide.ishelpful.com/en/contributing)

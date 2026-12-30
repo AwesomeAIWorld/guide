@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import llmstxt from 'vitepress-plugin-llms'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -40,6 +41,18 @@ function buildSidebar(prefix: '' | 'en', overview: string) {
 }
 
 export default defineConfig({
+  vite: {
+    plugins: [
+      llmstxt({
+        domain: 'https://guide.ishelpful.com',
+        title: 'AI Tool Guides / AI 工具教程',
+        description: 'Hands-on guides for AI tools (Orca, Grok Bot) in Chinese and English.',
+        generateLLMsTxt: false,
+        generateLLMFriendlyDocsForEachPage: false,
+        ignoreFiles: ['index.md', 'en/index.md', 'about.md', 'en/about.md', 'contributing.md', 'en/contributing.md']
+      })
+    ]
+  },
   lang: 'zh-CN',
   title: 'AI 工具教程',
   description: '各种 AI 工具的上手教程与使用技巧',
