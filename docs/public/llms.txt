@@ -23,6 +23,24 @@ Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.t
 - [实用场景](https://guide.ishelpful.com/grok-bot/12-use-cases)
 - [常见问题](https://guide.ishelpful.com/grok-bot/13-faq)
 
+### Multica
+
+- [Multica](https://guide.ishelpful.com/multica/): 面向编程智能体的团队工作区：把 Claude Code、Codex 等接到同一块看板，派活、定时跑检查、审阅每次结果。
+- [Multica 是什么](https://guide.ishelpful.com/multica/01-what-is-multica)
+- [下载安装与连接电脑](https://guide.ishelpful.com/multica/02-install)
+- [创建智能体，派出第一个任务](https://guide.ishelpful.com/multica/03-first-task)
+- [Issue 日常协作：评论、@智能体与快捷操作](https://guide.ishelpful.com/multica/04-issues)
+- [私聊智能体与收件箱](https://guide.ishelpful.com/multica/05-chat-inbox)
+- [项目、Lead Agent 与工作流](https://guide.ishelpful.com/multica/06-projects)
+- [技能与小队](https://guide.ishelpful.com/multica/07-skills-squads)
+- [Autopilot 与 Issue 唤醒：让工作自动跑](https://guide.ishelpful.com/multica/08-autopilots)
+- [查看、停止与重试运行，启动开发环境](https://guide.ishelpful.com/multica/09-runs-environments)
+- [桌面端技巧：标签页、语音输入、托盘与更新](https://guide.ishelpful.com/multica/10-desktop)
+- [在飞书、Slack、Telegram、微信里用智能体，关联 GitHub](https://guide.ishelpful.com/multica/11-integrations)
+- [用 CLI 管理工作区和 Issue](https://guide.ishelpful.com/multica/12-cli)
+- [自托管并让桌面端连上](https://guide.ishelpful.com/multica/13-self-host)
+- [常见问题与排障](https://guide.ishelpful.com/multica/14-faq)
+
 ### Orca
 
 - [Orca](https://guide.ishelpful.com/orca/): 开源桌面 IDE，在相互隔离的 git worktree 中并排运行 Claude Code、Codex、Gemini CLI 等多个 AI 编程智能体。
@@ -59,6 +77,24 @@ Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.t
 - [Team Bots](https://guide.ishelpful.com/en/grok-bot/11-team-bots)
 - [Use cases](https://guide.ishelpful.com/en/grok-bot/12-use-cases)
 - [FAQ](https://guide.ishelpful.com/en/grok-bot/13-faq)
+
+### Multica
+
+- [Multica](https://guide.ishelpful.com/en/multica/): A team workspace for coding agents. Connect Claude Code, Codex and more to one shared board, hand out work, run scheduled checks, and review every result.
+- [What Is Multica](https://guide.ishelpful.com/en/multica/01-what-is-multica)
+- [Install and Connect Your Computer](https://guide.ishelpful.com/en/multica/02-install)
+- [Create an Agent and Send Its First Task](https://guide.ishelpful.com/en/multica/03-first-task)
+- [Working on Issues: Comments, @-mentioning Agents, and Quick Actions](https://guide.ishelpful.com/en/multica/04-issues)
+- [Private Chat with Agents and the Inbox](https://guide.ishelpful.com/en/multica/05-chat-inbox)
+- [Projects, Lead Agents, and Workflows](https://guide.ishelpful.com/en/multica/06-projects)
+- [Skills and Squads](https://guide.ishelpful.com/en/multica/07-skills-squads)
+- [Autopilots and Issue Wakeups: Let Work Run on Its Own](https://guide.ishelpful.com/en/multica/08-autopilots)
+- [View, Stop, and Retry Runs; Start Dev Environments](https://guide.ishelpful.com/en/multica/09-runs-environments)
+- [Desktop Tips: Tabs, Voice Input, Tray, and Updates](https://guide.ishelpful.com/en/multica/10-desktop)
+- [Use Agents in Feishu, Slack, Telegram, and WeChat; Link GitHub](https://guide.ishelpful.com/en/multica/11-integrations)
+- [Manage Workspaces and Issues with the CLI](https://guide.ishelpful.com/en/multica/12-cli)
+- [Self-Host and Connect Desktop](https://guide.ishelpful.com/en/multica/13-self-host)
+- [FAQ and Troubleshooting](https://guide.ishelpful.com/en/multica/14-faq)
 
 ### Orca
 
