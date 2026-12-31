@@ -59,9 +59,9 @@ Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.t
 - [Orca CLI 与自动化](https://guide.ishelpful.com/orca/13-cli)
 - [常见问题](https://guide.ishelpful.com/orca/14-faq)
 
-### WorkBuddy
+### WorkBuddy（中国区）
 
-- [WorkBuddy](https://guide.ishelpful.com/workbuddy/): 腾讯云出品的桌面 AI 智能体工作台（中国区）：一句话交付 PPT、表格、文档、网页，支持定时任务、技能和微信/企业微信远程使唤。
+- [WorkBuddy（中国区）](https://guide.ishelpful.com/workbuddy/): 腾讯云出品的桌面 AI 智能体工作台（中国区）：一句话交付 PPT、表格、文档、网页，支持定时任务、技能和微信/企业微信远程使唤。
 - [WorkBuddy 是什么](https://guide.ishelpful.com/workbuddy/01-what-is-workbuddy)
 - [下载安装与登录](https://guide.ishelpful.com/workbuddy/02-install)
 - [开启第一个任务](https://guide.ishelpful.com/workbuddy/03-first-task)
@@ -76,6 +76,21 @@ Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.t
 - [零代码做网站、小程序并发布](https://guide.ishelpful.com/workbuddy/12-build-apps)
 - [实战案例与上手技巧](https://guide.ishelpful.com/workbuddy/13-practice)
 - [常见问题与错误码](https://guide.ishelpful.com/workbuddy/14-faq)
+
+### WorkBuddy（海外版）
+
+- [WorkBuddy（海外版）](https://guide.ishelpful.com/workbuddy-global/): 腾讯 WorkBuddy AI 的海外版（workbuddy.ai）：一句话交付文档、表格、PPT，支持技能、连接器、定时任务，可在 Telegram、Slack、Discord 里远程派活。
+- [WorkBuddy 海外版是什么](https://guide.ishelpful.com/workbuddy-global/01-what-is-workbuddy)
+- [下载安装与登录](https://guide.ishelpful.com/workbuddy-global/02-install)
+- [开启第一个任务](https://guide.ishelpful.com/workbuddy-global/03-first-task)
+- [任务对话与查看结果](https://guide.ishelpful.com/workbuddy-global/04-conversation-results)
+- [管理任务](https://guide.ishelpful.com/workbuddy-global/05-task-management)
+- [模型与系统设置](https://guide.ishelpful.com/workbuddy-global/06-settings)
+- [技能与专家](https://guide.ishelpful.com/workbuddy-global/07-skills-experts)
+- [连接器](https://guide.ishelpful.com/workbuddy-global/08-connectors)
+- [定时任务](https://guide.ishelpful.com/workbuddy-global/09-automation)
+- [用 Telegram、Slack、Discord 远程使唤](https://guide.ishelpful.com/workbuddy-global/10-remote-control)
+- [常见问题与错误码](https://guide.ishelpful.com/workbuddy-global/11-faq)
 
 ## English
 
@@ -132,9 +147,9 @@ Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.t
 - [Orca CLI and Automation](https://guide.ishelpful.com/en/orca/13-cli)
 - [FAQ](https://guide.ishelpful.com/en/orca/14-faq)
 
-### WorkBuddy
+### WorkBuddy (China)
 
-- [WorkBuddy](https://guide.ishelpful.com/en/workbuddy/): Tencent Cloud's desktop AI agent workbench (China edition). Turn one sentence into slides, spreadsheets, documents, and web pages, with scheduled tasks, skills, and remote control from WeChat and WeCom.
+- [WorkBuddy (China)](https://guide.ishelpful.com/en/workbuddy/): Tencent Cloud's desktop AI agent workbench (China edition). Turn one sentence into slides, spreadsheets, documents, and web pages, with scheduled tasks, skills, and remote control from WeChat and WeCom.
 - [What Is WorkBuddy](https://guide.ishelpful.com/en/workbuddy/01-what-is-workbuddy)
 - [Download, Install and Sign In](https://guide.ishelpful.com/en/workbuddy/02-install)
 - [Start Your First Task](https://guide.ishelpful.com/en/workbuddy/03-first-task)
@@ -149,6 +164,21 @@ Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.t
 - [Build and Publish Websites and Mini Programs Without Code](https://guide.ishelpful.com/en/workbuddy/12-build-apps)
 - [Hands-on Cases and Tips](https://guide.ishelpful.com/en/workbuddy/13-practice)
 - [FAQ and Error Codes](https://guide.ishelpful.com/en/workbuddy/14-faq)
+
+### WorkBuddy (Global)
+
+- [WorkBuddy (Global)](https://guide.ishelpful.com/en/workbuddy-global/): The global edition of Tencent's WorkBuddy AI (workbuddy.ai). Turn one sentence into documents, spreadsheets, and slides, with skills, connectors, scheduled tasks, and remote control from Telegram, Slack, and Discord.
+- [What Is WorkBuddy (Global)](https://guide.ishelpful.com/en/workbuddy-global/01-what-is-workbuddy)
+- [Download, Install, and Sign In](https://guide.ishelpful.com/en/workbuddy-global/02-install)
+- [Your First Task](https://guide.ishelpful.com/en/workbuddy-global/03-first-task)
+- [Conversations and Results](https://guide.ishelpful.com/en/workbuddy-global/04-conversation-results)
+- [Managing Tasks](https://guide.ishelpful.com/en/workbuddy-global/05-task-management)
+- [Models and Settings](https://guide.ishelpful.com/en/workbuddy-global/06-settings)
+- [Skills and Experts](https://guide.ishelpful.com/en/workbuddy-global/07-skills-experts)
+- [Connectors](https://guide.ishelpful.com/en/workbuddy-global/08-connectors)
+- [Scheduled Tasks](https://guide.ishelpful.com/en/workbuddy-global/09-automation)
+- [Remote Control from Telegram, Slack, and Discord](https://guide.ishelpful.com/en/workbuddy-global/10-remote-control)
+- [FAQ and Error Codes](https://guide.ishelpful.com/en/workbuddy-global/11-faq)
 
 ## Optional
 

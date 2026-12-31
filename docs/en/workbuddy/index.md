@@ -1,14 +1,14 @@
 ---
-title: WorkBuddy
+title: WorkBuddy (China)
 description: Tencent Cloud's desktop AI agent workbench (China edition). Turn one sentence into slides, spreadsheets, documents, and web pages, with scheduled tasks, skills, and remote control from WeChat and WeCom.
 category: Agent
 vendor: Tencent Cloud
 tags: [Agent, Office, Desktop app, China]
 ---
 
-# WorkBuddy Guide
+# WorkBuddy (China) Guide
 
-WorkBuddy is a desktop AI agent workbench from Tencent Cloud's CodeBuddy team. It plans steps, calls tools, and works with local files on your computer, turning a one-line request into usable files and results. This guide covers the China edition (workbuddy.cn), in the order you'll use it.
+WorkBuddy is a desktop AI agent workbench from Tencent Cloud's CodeBuddy team. It plans steps, calls tools, and works with local files on your computer, turning a one-line request into usable files and results. This guide covers the China edition (workbuddy.cn), in the order you'll use it. For the global edition, see the [WorkBuddy (Global) guide](/en/workbuddy-global/).
 
 ## What you'll learn
 

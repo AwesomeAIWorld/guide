@@ -1,14 +1,14 @@
 ---
-title: WorkBuddy
+title: WorkBuddy（中国区）
 description: 腾讯云出品的桌面 AI 智能体工作台（中国区）：一句话交付 PPT、表格、文档、网页，支持定时任务、技能和微信/企业微信远程使唤。
 category: Agent
 vendor: 腾讯云
 tags: [Agent, 办公, 桌面应用, 中国区]
 ---
 
-# WorkBuddy 教程
+# WorkBuddy（中国区）教程
 
-WorkBuddy 是腾讯云 CodeBuddy 团队推出的桌面 AI 智能体工作台，能在你电脑上规划步骤、调用工具、操作本地文件，把一句话需求交付成可用的文件和成果。本教程针对中国区版本（workbuddy.cn），按动手顺序编排。
+WorkBuddy 是腾讯云 CodeBuddy 团队推出的桌面 AI 智能体工作台，能在你电脑上规划步骤、调用工具、操作本地文件，把一句话需求交付成可用的文件和成果。本教程针对中国区版本（workbuddy.cn），按动手顺序编排；海外用户请看 [WorkBuddy（海外版）教程](/workbuddy-global/)。
 
 ## 你将学到
 
