@@ -1,10 +1,11 @@
 <script setup lang="ts">
 import { ref, computed, watch, nextTick, onMounted, onUnmounted } from 'vue'
-import { useData, useRoute, withBase } from 'vitepress'
-import { reader, type Chapter } from '../reader'
+import { useData, useRoute, withBase, onContentUpdated } from 'vitepress'
+import { reader, setOutline, type Chapter } from '../reader'
 import ChapterBlock from './ChapterBlock.vue'
 
-const { theme, page, lang, site } = useData()
+const { theme, page, lang, site, frontmatter } = useData()
+const outlineRange = () => frontmatter.value.outline ?? theme.value.outline
 const isEn = computed(() => lang.value.startsWith('en'))
 const route = useRoute()
 const sentinel = ref<HTMLElement | null>(null)
@@ -38,6 +39,13 @@ async function fetchChapter(item: { link: string; text: string }): Promise<Chapt
     const doc = new DOMParser().parseFromString(await res.text(), 'text/html')
     const el = doc.querySelector('main .vp-doc > div') || doc.querySelector('main .vp-doc')
     if (!el) return null
+    // 拼接后的章节标题 id 加前缀，避免与当前章节重名，目录锚点才能跳对位置
+    const slug = (item.link.replace(/\/$/, '').split('/').pop() || 'index').replace(/[^\w-]/g, '')
+    el.querySelectorAll('[id]').forEach((n) => { n.id = `${slug}--${n.id}` })
+    el.querySelectorAll('a[href^="#"]').forEach((a) => {
+      const h = a.getAttribute('href') || ''
+      if (h.length > 1) a.setAttribute('href', `#${slug}--${h.slice(1)}`)
+    })
     return { link: item.link, title: item.text, html: el.innerHTML, editPath: editPathOf(item.link) }
   } catch {
     return null
@@ -93,8 +101,9 @@ function updateCurrent() {
   const sections = Array.from(document.querySelectorAll<HTMLElement>('.cr-chapter'))
   const main = chain.value[startIndex.value]
   if (!main) return
-  const mainEl = document.querySelector<HTMLElement>('.VPDoc main .vp-doc')
+  const mainEl = document.querySelector<HTMLElement>('.VPDoc main > .vp-doc')
   let cur = { link: main.link, title: main.text }
+  let curEl: Element | null = mainEl
   let best = -Infinity
   const line = Math.round(window.innerHeight * 0.3)
   const candidates: { el: HTMLElement; link: string; title: string }[] = sections.map((el) => ({
@@ -108,9 +117,11 @@ function updateCurrent() {
     if (top <= line && top > best) {
       best = top
       cur = { link: c.link, title: c.title }
+      curEl = c.el
     }
   }
   setActive(cur.link, cur.title)
+  setOutline(curEl, cur.link, outlineRange())
 }
 
 function onScroll() {
@@ -141,6 +152,11 @@ function reset() {
   userScrolled = false
   lastY = window.scrollY
 }
+
+// 页面内容更新（首次进入或点侧边栏换页）后，目录先指向入口章节
+onContentUpdated(() => {
+  requestAnimationFrame(() => setOutline(document.querySelector('.VPDoc main > .vp-doc'), '__main__' + route.path, outlineRange(), true))
+})
 
 watch(() => route.path, async () => {
   reset()

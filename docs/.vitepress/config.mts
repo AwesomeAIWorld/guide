@@ -51,7 +51,15 @@ export default defineConfig({
         generateLLMFriendlyDocsForEachPage: false,
         ignoreFiles: ['index.md', 'en/index.md', 'about.md', 'en/about.md', 'contributing.md', 'en/contributing.md']
       })
-    ]
+    ],
+    resolve: {
+      alias: [
+        // 连续阅读：右侧「本页目录」与移动端目录随当前章节更新
+        { find: /^.*\/VPDocAsideOutline\.vue$/, replacement: fileURLToPath(new URL('./theme/overrides/VPDocAsideOutline.vue', import.meta.url)) },
+        { find: /^.*\/VPLocalNavOutlineDropdown\.vue$/, replacement: fileURLToPath(new URL('./theme/overrides/VPLocalNavOutlineDropdown.vue', import.meta.url)) },
+        { find: /^@vpt\/(.*)$/, replacement: path.resolve(docsDir, '../node_modules/vitepress/dist/client/theme-default/$1') }
+      ]
+    }
   },
   lang: 'zh-CN',
   title: 'AI 工具教程',
