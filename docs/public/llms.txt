@@ -59,6 +59,24 @@ Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.t
 - [Orca CLI 与自动化](https://guide.ishelpful.com/orca/13-cli)
 - [常见问题](https://guide.ishelpful.com/orca/14-faq)
 
+### WorkBuddy
+
+- [WorkBuddy](https://guide.ishelpful.com/workbuddy/): 腾讯云出品的桌面 AI 智能体工作台（中国区）：一句话交付 PPT、表格、文档、网页，支持定时任务、技能和微信/企业微信远程使唤。
+- [WorkBuddy 是什么](https://guide.ishelpful.com/workbuddy/01-what-is-workbuddy)
+- [下载安装与登录](https://guide.ishelpful.com/workbuddy/02-install)
+- [开启第一个任务](https://guide.ishelpful.com/workbuddy/03-first-task)
+- [任务对话与查看结果](https://guide.ishelpful.com/workbuddy/04-conversation-results)
+- [管理任务与项目](https://guide.ishelpful.com/workbuddy/05-tasks-projects)
+- [权限、模型与记忆设置](https://guide.ishelpful.com/workbuddy/06-settings)
+- [技能与专家](https://guide.ishelpful.com/workbuddy/07-skills-experts)
+- [连接器、MCP 与插件](https://guide.ishelpful.com/workbuddy/08-connectors-mcp)
+- [定时任务](https://guide.ishelpful.com/workbuddy/09-automation)
+- [远程使唤 WorkBuddy](https://guide.ishelpful.com/workbuddy/10-remote-assistant)
+- [资料库与知识库](https://guide.ishelpful.com/workbuddy/11-knowledge)
+- [零代码做网站、小程序并发布](https://guide.ishelpful.com/workbuddy/12-build-apps)
+- [实战案例与上手技巧](https://guide.ishelpful.com/workbuddy/13-practice)
+- [常见问题与错误码](https://guide.ishelpful.com/workbuddy/14-faq)
+
 ## English
 
 ### Grok Bot
@@ -113,6 +131,24 @@ Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.t
 - [Mobile: Keep Up with Your Agents Anywhere](https://guide.ishelpful.com/en/orca/12-mobile)
 - [Orca CLI and Automation](https://guide.ishelpful.com/en/orca/13-cli)
 - [FAQ](https://guide.ishelpful.com/en/orca/14-faq)
+
+### WorkBuddy
+
+- [WorkBuddy](https://guide.ishelpful.com/en/workbuddy/): Tencent Cloud's desktop AI agent workbench (China edition). Turn one sentence into slides, spreadsheets, documents, and web pages, with scheduled tasks, skills, and remote control from WeChat and WeCom.
+- [What Is WorkBuddy](https://guide.ishelpful.com/en/workbuddy/01-what-is-workbuddy)
+- [Download, Install and Sign In](https://guide.ishelpful.com/en/workbuddy/02-install)
+- [Start Your First Task](https://guide.ishelpful.com/en/workbuddy/03-first-task)
+- [Conversations and Results](https://guide.ishelpful.com/en/workbuddy/04-conversation-results)
+- [Managing tasks and projects](https://guide.ishelpful.com/en/workbuddy/05-tasks-projects)
+- [Permissions, models, and memory settings](https://guide.ishelpful.com/en/workbuddy/06-settings)
+- [Skills and experts](https://guide.ishelpful.com/en/workbuddy/07-skills-experts)
+- [Connectors, MCP, and plugins](https://guide.ishelpful.com/en/workbuddy/08-connectors-mcp)
+- [Scheduled Tasks](https://guide.ishelpful.com/en/workbuddy/09-automation)
+- [Use WorkBuddy Remotely](https://guide.ishelpful.com/en/workbuddy/10-remote-assistant)
+- [Library and Knowledge Bases](https://guide.ishelpful.com/en/workbuddy/11-knowledge)
+- [Build and Publish Websites and Mini Programs Without Code](https://guide.ishelpful.com/en/workbuddy/12-build-apps)
+- [Hands-on Cases and Tips](https://guide.ishelpful.com/en/workbuddy/13-practice)
+- [FAQ and Error Codes](https://guide.ishelpful.com/en/workbuddy/14-faq)
 
 ## Optional
 
