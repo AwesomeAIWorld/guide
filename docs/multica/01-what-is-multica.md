@@ -10,6 +10,8 @@ title: Multica 是什么
 
 Multica 是给团队用的编程智能体工作区：把 Claude Code、Codex 等编程工具接到同一块看板上，像给同事派活一样把 Issue 交给智能体。智能体在你连接的电脑上（或云端）干活，结果写回 Issue，整个团队都能审阅。
 
+![工作区看板：成员和多个智能体在同一块看板上推进 Issue](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/workspace-overview.144gvtjpbiyt9.webp)
+
 它不替代你已经在用的编程工具，而是去调用电脑上已经装好并登录的那款工具。
 
 ## 能拿它做什么

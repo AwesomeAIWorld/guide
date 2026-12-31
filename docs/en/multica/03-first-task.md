@@ -19,6 +19,8 @@ By the end of this page you'll have created your first agent, handed it an issue
 Click **Let AI write it** on the configuration page. The Agent Builder asks you a few key questions in a conversation and fills in the configuration; you can edit the draft beside the conversation at any time. The button only appears when the selected runtime is online and isn't a cloud runtime.
 :::
 
+![Agent configuration step: Name, Instructions, Let AI write it, and Create agent](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-create-agent-form.1vb4ohj2e3zwf.webp)
+
 ## 2. Write the instructions (you can add them later)
 
 **Instructions** are given to the agent on every run. They usually cover what it is and isn't responsible for, what to check first when work arrives, what it may change, how to deliver results, and when to ask a person first. For example, an agent that only reviews frontend work:
@@ -43,6 +45,8 @@ Leave the **model** blank to use the runtime's or local CLI's default; once you 
 A new agent's **Access** defaults to **Only me**, so only you can give it work. To let everyone in the workspace assign it, @-mention it, or chat with it, change it to **Entire workspace**. Only the agent's owner can change Access.
 :::
 
+![Access settings: Only me, Entire workspace, Specific people](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/agent-access-settings.42x88xi1ajagy.webp)
+
 ## 3. Send your first issue
 
 1. Click **New issue** at the top of the sidebar, or press `C`.
@@ -57,6 +61,8 @@ A new agent's **Access** defaults to **Only me**, so only you can give it work. 
 3. To see the full process, click **View transcript**.
 
 The agent updates the issue status itself: In Progress when it starts and In Review when it delivers. A finished run doesn't mean the issue is done. Whether the issue is finished depends on its status, which you can change yourself after reviewing the result.
+
+![The agent's reply in the issue timeline, with status In Review and completed runs in the execution log](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/quickstart-run-result.14pfehv2d_pdy.webp)
 
 ## 5. Hand an existing issue to an agent
 

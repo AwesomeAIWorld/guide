@@ -29,6 +29,8 @@ You can also click a link printed in the terminal, and it opens in the adjacent 
 - The **⋯** menu also has zoom, **Fit to Width**, viewport size, and more. Set a custom viewport size to test responsive layouts without resizing the pane; the page's media queries apply to the emulated size.
 - Agents can operate this browser too (through CLI commands like `orca browser snapshot` and `orca browser click`), using the same tabs as you. While it's working, its cursor and an activity indicator appear on the page.
 
+![An agent driving the built-in browser tab next to it through the orca CLI](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/orca/orca-browser-use.jpg)
+
 ::: tip Tabs you haven't looked at in a while
 **Memory Saver** frees pages you haven't viewed in 4 hours by default. The tab stays, and it reloads when you switch back, but in-page state such as scroll position may reset. You can change the time or turn it off in **Settings → Browser & computer use**.
 :::

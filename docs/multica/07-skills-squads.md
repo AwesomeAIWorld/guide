@@ -21,6 +21,8 @@ title: 技能与小队
 | **Import from URL** | 从 GitHub、ClawHub 或 Skills.sh 导入已发布的技能 |
 | **Copy from a runtime** | 扫描已连接电脑上的技能，复制选中的到工作区 |
 
+![Skills 页面 + 菜单里的四种新建 / 导入方式](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-skill-new-modal.04u5p4fu1_k-0.webp)
+
 从运行时复制的是当时的快照，之后本地文件的改动不会自动同步。
 
 ## 2. 写好 SKILL.md
@@ -70,6 +72,8 @@ scripts/check.sh
 2. 添加成员。普通成员只能选自己有权运行的智能体。
 3. 给每个成员写角色描述，告诉队长谁适合做什么。它只是参考信息，不授予权限，也不会自动触发成员。
 4. 在小队说明里写分派规则、协作约定和背景，比如"数据库相关交给 A，前端交给 B"。队长和在小队 Issue 上工作的每个智能体成员都会收到。
+
+![小队详情页：队长、成员及角色描述、小队说明](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-squad-detail.17h_rz89-hx04.webp)
 
 ## 5. 把工作交给小队
 

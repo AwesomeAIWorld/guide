@@ -18,6 +18,8 @@ Every time an agent starts working, Multica creates a **run**. One issue can hav
 2. No right sidebar? Click the panel button in the issue header (shortcut `⌘/` / `Ctrl+/`). On narrow windows it starts collapsed.
 3. Click **View transcript** on a row to see the agent's messages, tool calls, and errors. For a run in progress the content keeps streaming; **Newest first** flips the order.
 
+![Run transcript: status timeline, agent summary, and individual tool calls](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/task-transcript.1gk_yfee67ln7.webp)
+
 While an agent works, the issue header also shows a chip like "Engineer is working"; hover it to see the active runs. The **Runs** dialog opened by **Open timeline** totals **Spent**, **Tokens**, and **Agent time** (costs are estimates).
 
 Common states:
@@ -78,6 +80,8 @@ When you see a failure reason, check these first:
 ## 5. Start a dev environment
 
 When an agent works on a web app, the **Environments** section of the issue sidebar lists the servers the issue's runs started, grouped by machine. Click **Open** to open one, or **Copy URL** to copy its address.
+
+![Issue sidebar showing the linked PR card and a running environment under Environments](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-issue-pr-and-env.1zaqgmqvk9q4t.webp)
 
 ### No setup: detection
 

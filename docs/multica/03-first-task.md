@@ -19,6 +19,8 @@ title: 创建智能体，派出第一个任务
 在配置页点 **Let AI write it**，Agent Builder 会通过对话问你几个关键问题，然后补全配置；对话过程中你可以随时改旁边的草稿。这个按钮只在所选运行时在线、且不是云端运行时时出现。
 :::
 
+![创建智能体的配置页：Name、Instructions、Let AI write it 与 Create agent](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-create-agent-form.1vb4ohj2e3zwf.webp)
+
 ## 2. 写好指令（可以之后再补）
 
 **Instructions** 会在每次运行时交给智能体，通常写清楚这几点：负责什么、不负责什么；接到活先看什么；允许改哪些东西；怎么交付结果；什么情况要先问人。比如一个只做前端评审的智能体：
@@ -43,6 +45,8 @@ title: 创建智能体，派出第一个任务
 新智能体的 **Access** 默认是 **Only me**，只有你能派活给它。想让全队成员都能分配、@ 或和它对话，改成 **Entire workspace**。只有智能体的所有者能修改 Access。
 :::
 
+![Access 设置：Only me、Entire workspace、Specific people](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/agent-access-settings.42x88xi1ajagy.webp)
+
 ## 3. 派出第一个 Issue
 
 1. 点侧边栏顶部的 **New issue**，或按 `C`。
@@ -57,6 +61,8 @@ title: 创建智能体，派出第一个任务
 3. 想看完整过程，点 **View transcript**。
 
 智能体会自己更新 Issue 状态：开始时设为 In Progress，交付时设为 In Review。运行结束不等于 Issue 完成，Issue 是否完成看它的状态，你审阅结果后可以自己修改状态。
+
+![智能体在 Issue 时间线里的回复，右侧状态为 In Review、执行日志已完成](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/quickstart-run-result.14pfehv2d_pdy.webp)
 
 ## 5. 把已有的 Issue 交给智能体
 

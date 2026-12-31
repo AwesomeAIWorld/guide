@@ -114,6 +114,8 @@ If the token leaks, revoke it with @BotFather and reconnect with the new token.
 2. Scan it with **your own** WeChat account and confirm on your phone. If asked for a numeric verification code, enter it in the dialog. The QR code lasts at most 5 minutes.
 3. Send the Bot a new private message in WeChat.
 
+![Connecting WeChat from the agent's Messaging: QR login](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/qr-login.2rm0ht-1crz5_.png)
+
 The scanning WeChat account is linked to the Multica user who opened the dialog, and its messages run with your permissions. Don't let anyone else scan the QR code; other WeChat accounts and group messages are not accepted. Replies are plain text with no streaming updates.
 
 ## 5. Connect DingTalk
@@ -167,6 +169,8 @@ Once GitHub is connected, pull requests attach to issues automatically by issue 
 1. Open **Settings → Code** and click **Connect GitHub** in the **GitHub** row.
 2. In GitHub, pick the account or organization and authorize all repositories or a subset.
 3. Back in Multica, check the account and workspace, then click **Connect**. GitHub is connected only after this step.
+
+![Settings → Code with GitHub connected, a registered repository, and the after-merge status setting](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-repo-settings.13abypduvzakv.webp)
 
 **Attach a PR to an issue**: the simplest way is to put the issue identifier in the branch name or PR title. For issue `MUL-123`:
 

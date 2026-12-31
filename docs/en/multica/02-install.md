@@ -68,6 +68,8 @@ multica setup
 
 4. `multica setup` opens a browser to finish sign-in, then leaves the daemon running in the background. Once the daemon is online, the dialog usually detects the computer within a minute.
 
+![Add a computer dialog: the two commands and the waiting-for-detection notice](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/quickstart-add-computer.2eekdhyr3drs4.webp)
+
 Two common cases:
 
 - **The terminal can't find `multica` after installing**: run the `export PATH` command the script printed, then run `multica setup` again.
@@ -80,6 +82,8 @@ A daemon started from the command line doesn't come back on its own after a rebo
 ## 4. Confirm the runtime is online
 
 Open **Team → Runtimes**. Your coding tool should appear under this computer and show as online. Once you see that, you're ready to create an agent.
+
+![Team → Runtimes with this computer shown as Online](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-runtimes-list.1fjra4ujal8bj.webp)
 
 Just installed a new tool and it isn't there? The running daemon checks for new tools every two minutes. To detect it right away:
 

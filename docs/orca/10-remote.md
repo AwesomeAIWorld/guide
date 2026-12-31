@@ -56,6 +56,8 @@ SSH 模式下，运行时仍归你笔记本上的 Orca 管：`git worktree` 和�
 3. 直接在 Orca 里编辑文件，保存会同步到远程文件系统。
 4. 像平常一样在笔记本上看 diff、提交、推送。
 
+![新建 worktree 时在 Run on 里选择本机或 SSH 主机](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/orca/ways-to-run-run-on.png)
+
 ### 5. 访问远程的开发服务器
 
 智能体在远程启动了开发服务器？打开右侧边栏的 **Ports** 标签页（`Cmd+Shift+I`），Orca 会列出远程主机上正在监听的端口，点一下就能转发到本地，然后用内置浏览器打开。

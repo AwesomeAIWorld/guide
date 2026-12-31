@@ -44,6 +44,8 @@ title: 私聊智能体与收件箱
 - 在 Issue、项目或有标题的文档页面，点悬浮窗里的 **Add this page as context**，或在输入框按 `Tab`，下一条消息会附上这个页面的链接。
 - 不想要悬浮窗：**Settings → Preferences → Chat & agents** 里关闭 **Floating chat window**，只对当前设备生效。
 
+![从底部状态栏打开的悬浮快捷聊天窗](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-chat-ask-in-issue.38_cmns7dpoa3.webp)
+
 ## 3. 查看、停止和插话
 
 - 智能体工作时，Chat 会显示最近的六个步骤，可以展开查看更早的。

@@ -26,6 +26,8 @@ title: Autopilot 与 Issue 唤醒：让工作自动跑
    - **Triggers**：定时或 Webhook。
 3. 保存后默认就是启用状态。点 **Run now** 可以随时完整跑一遍，不用等定时。
 
+![Autopilot 详情页：Runbook、定时触发器和 Run now 按钮](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-autopilot-detail.0hrgv5wu-zg3b.webp)
+
 ## 2. 选择执行模式
 
 | 模式 | 行为 | 适合 |
@@ -38,6 +40,8 @@ title: Autopilot 与 Issue 唤醒：让工作自动跑
 ## 3. 设置定时
 
 定时编辑器里可以选运行时间、重复的日子、时间窗口和时区，并预览接下来的运行时间。一个 Autopilot 可以有多个定时。
+
+![定时编辑器：时间、重复日子、时区和接下来几次运行的预览](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/autopilot-schedule.2fy-qmef-fvdb.webp)
 
 复杂规则可以直接写标准的 5 段 cron（分 时 日 月 周）：
 
