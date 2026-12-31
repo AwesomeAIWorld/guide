@@ -44,7 +44,7 @@ You don't have to leave the page you're on. Press `⌘J` (`Ctrl+J` on Windows / 
 - On an issue, project, or titled doc, click **Add this page as context** in the floating window, or press `Tab` in the input, and your next message includes a link to that page.
 - Don't want the floating window? Turn off **Floating chat window** under **Settings → Preferences → Chat & agents**. It applies to the current device only.
 
-![Floating quick chat opened from the bottom status bar](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-chat-ask-in-issue.38_cmns7dpoa3.webp)
+![Floating quick chat opened from the bottom status bar](https://img.ishelpful.com/multica/tutorial-chat-ask-in-issue.38_cmns7dpoa3.webp)
 
 ## 3. Watch, stop, and cut in
 

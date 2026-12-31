@@ -21,7 +21,7 @@ On the workspace **Skills** page, choose to create a new skill. There are four w
 | **Import from URL** | Import a published skill from GitHub, ClawHub, or Skills.sh |
 | **Copy from a runtime** | Scan skills on a connected computer and copy the selected ones into the workspace |
 
-![The four ways to create or import a skill under the + menu](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-skill-new-modal.04u5p4fu1_k-0.webp)
+![The four ways to create or import a skill under the + menu](https://img.ishelpful.com/multica/tutorial-skill-new-modal.04u5p4fu1_k-0.webp)
 
 Copying from a runtime takes a snapshot at that moment; later changes to the local files don't sync automatically.
 
@@ -73,7 +73,7 @@ It fits work that needs several capabilities when the specific owner isn't clear
 3. Write a role description for each member to tell the leader who's suited for what. It's context only: it grants no permissions and never triggers members automatically.
 4. In the squad instructions, write routing rules, collaboration norms, and background, such as "send database work to A, frontend to B." The leader and every agent member working on the squad's issues receive them.
 
-![Squad detail: leader, members with role descriptions, and squad instructions](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-squad-detail.17h_rz89-hx04.webp)
+![Squad detail: leader, members with role descriptions, and squad instructions](https://img.ishelpful.com/multica/tutorial-squad-detail.17h_rz89-hx04.webp)
 
 ## 5. Hand work to the squad
 

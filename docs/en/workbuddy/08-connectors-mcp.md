@@ -15,7 +15,7 @@ The difference in one line: a **连接器** (Connector) is a ready-made integrat
 3. Follow the on-page prompts to sign in, authorize, or configure it.
 4. When a green dot appears next to the card name and **去对话** (Start chat) shows on the right, it's connected.
 
-![The connector management page](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/connector-management-page.1yj5GbzF.png)
+![The connector management page](https://img.ishelpful.com/workbuddy/connector-management-page.1yj5GbzF.png)
 
 If you'd rather not browse, just say "帮我安装 QQ 邮箱连接器" (install the QQ Mail connector for me) in a conversation, and WorkBuddy guides you through installing and authorizing it.
 
@@ -47,7 +47,7 @@ There are four ways; use whichever suits you:
 - **Connect on demand mid-task**: when a task needs a service that isn't connected yet, a connection card appears above the input box. Click it and complete authorization, and the task continues automatically without starting over.
 - **Reference in a scheduled task**: when creating or editing a scheduled task, click **+** at the bottom left of the prompt box and choose a plugin under **插件** (Plugins). The connector capabilities in that plugin take effect with the task.
 
-![Input box + > Connectors: turn on the connectors you need](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/connector-plus-enable.aVAh6S_5.png)
+![Input box + > Connectors: turn on the connectors you need](https://img.ishelpful.com/workbuddy/connector-plus-enable.aVAh6S_5.png)
 
 Once connected, just describe what you want in plain language. Connectors act as you and within your authorization, so for anything that sends email externally or changes content, check the recipients and content before letting it go ahead.
 
@@ -87,7 +87,7 @@ For services not in the list, click **自定义连接器** (Custom connector) at
 4. **Check the status light**: after saving, green means the MCP Server connected successfully; red means something's wrong, so check the configuration, the command environment, or the address.
 5. **Use it**: describe the need in plain language, for example "请通过企业微信机器人通知：正式产品已发布，请 @xxxx 进行验收。" (Notify via the WeCom bot: the production release is out, @xxxx please do acceptance testing.) Spelling out who to notify, what to say, and whether to @ someone makes it more reliable.
 
-![Entry for configuring MCP servers](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/image-28.Bh--Bb68.png)
+![Entry for configuring MCP servers](https://img.ishelpful.com/workbuddy/image-28.Bh--Bb68.png)
 
 MCP configuration has two levels; choose by purpose:
 
@@ -115,7 +115,7 @@ A plugin can contain skills, MCP connections, slash commands (for example typing
 3. In the installed list, click a plugin card to **更新** (Update) it to the latest version or **启用 / 禁用** (Enable / Disable) it; choose **管理** (Manage) to see its details, which is also where you uninstall it.
 4. If the built-in plugins aren't enough, click **+** on the plugin page, enter the address of a third-party plugin marketplace, and confirm to browse and install plugins from it.
 
-![The plugin market: browse and install plugins in one click](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/image-22.Gn2jdprE.png)
+![The plugin market: browse and install plugins in one click](https://img.ishelpful.com/workbuddy/image-22.Gn2jdprE.png)
 
 ::: tip Tip
 The **插件** (Plugins) entry above follows the official plugin and MCP docs. Its location may differ between client versions; go by what you see in your client.

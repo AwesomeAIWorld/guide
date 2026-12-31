@@ -56,7 +56,7 @@ Click **Add project**, choose the SSH host you just added, then pick a remote Gi
 3. Edit files directly in Orca; saves sync to the remote file system.
 4. Review diffs, commit, and push on your laptop as usual.
 
-![Choosing Local or an SSH host under Run on when creating a worktree](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/orca/ways-to-run-run-on.png)
+![Choosing Local or an SSH host under Run on when creating a worktree](https://img.ishelpful.com/orca/ways-to-run-run-on.png)
 
 ### 5. Reach remote dev servers
 

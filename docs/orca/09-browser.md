@@ -29,7 +29,7 @@ Orca 的浏览器是真正的 Chromium，有地址栏、历史记录和开发者
 - **⋯** 菜单里还有缩放、**Fit to Width**、视口尺寸等。设置一个自定义视口尺寸，就能在不调整窗格大小的情况下测试响应式布局，页面的媒体查询会按模拟尺寸生效。
 - 智能体也能操作这个浏览器（通过 `orca browser snapshot`、`orca browser click` 等 CLI 命令），用的是和你一样的标签页。它操作时页面上会出现它的光标和活动标记。
 
-![智能体通过 orca CLI 操作旁边的内置浏览器标签页](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/orca/orca-browser-use.jpg)
+![智能体通过 orca CLI 操作旁边的内置浏览器标签页](https://img.ishelpful.com/orca/orca-browser-use.jpg)
 
 ::: tip 长时间不看的标签页
 **Memory Saver** 默认会释放 4 小时没看过的页面，标签页还在，切回来时会重新加载，但滚动位置等页面内状态可能重置。可在 **Settings → Browser & computer use** 调整时间或关掉。

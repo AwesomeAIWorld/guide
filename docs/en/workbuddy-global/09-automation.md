@@ -10,7 +10,7 @@ After reading this, you can have WorkBuddy AI do work on a schedule (for example
 
 Click **Automation** in the left sidebar. This page shows your configured tasks, their status, and historical execution records. There are three ways to create a task: start from a template, fill it in manually, or just ask in a conversation.
 
-![Automation page with task templates](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/7583354cb74411f1a83052540008be5a.ByzQhNa-.png)
+![Automation page with task templates](https://img.ishelpful.com/workbuddy-global/7583354cb74411f1a83052540008be5a.ByzQhNa-.png)
 
 ## 2. Option 1: Start from a Template (Fastest)
 
@@ -25,7 +25,7 @@ A template is only a starting point. It does not automatically include the data 
 
 Click **Add** on the page and fill in the dialog:
 
-![Add automation dialog: name, prompt, workspace, permissions, schedule, and validity](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/5caae213b74411f18492525400380f7d.d9gT8Wl7.png)
+![Add automation dialog: name, prompt, workspace, permissions, schedule, and validity](https://img.ishelpful.com/workbuddy-global/5caae213b74411f18492525400380f7d.d9gT8Wl7.png)
 
 1. **Name**: Include what the task does so you can tell tasks apart, such as "Daily AI Briefing".
 2. **Prompt**: Describe the goal, data sources, processing scope, and output requirements.

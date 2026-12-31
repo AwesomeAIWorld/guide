@@ -54,7 +54,7 @@ title: Issue 日常协作：评论、@智能体与快捷操作
 3. 发送前看一眼输入框下方的触发预览：哪些智能体会开工、为什么会被触发、有没有你无权运行的。不想触发某个智能体，取消勾选即可，不用删掉名字。
 4. 发送后，在线的运行时通常会马上认领；运行时离线时，运行在队列里等。
 
-![评论框里 @Reviewer，下方触发预览显示 Will start when sent](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-comment-mention-reviewer.07c3vme2y7za4.webp)
+![评论框里 @Reviewer，下方触发预览显示 Will start when sent](https://img.ishelpful.com/multica/tutorial-comment-mention-reviewer.07c3vme2y7za4.webp)
 
 想看某条智能体评论是哪次运行产生的，点评论头部的 **Open full log** 图标。
 

@@ -18,7 +18,7 @@ title: 查看、停止与重试运行，启动开发环境
 2. 没看到右侧栏？点 Issue 顶部的面板按钮（快捷键 `⌘/` / `Ctrl+/`）。窄窗口下它默认收起。
 3. 在某一行点 **View transcript**，能看到智能体的消息、工具调用和报错。运行还在进行时，内容会实时追加；**Newest first** 可以切换顺序。
 
-![运行记录（transcript）：状态时间线、智能体总结和每次工具调用](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/task-transcript.1gk_yfee67ln7.webp)
+![运行记录（transcript）：状态时间线、智能体总结和每次工具调用](https://img.ishelpful.com/multica/task-transcript.1gk_yfee67ln7.webp)
 
 智能体工作时，Issue 顶部还会出现类似 “Engineer is working” 的状态条，悬停即可看到进行中的运行。**Open timeline** 打开的 **Runs** 对话框会汇总 **Spent**、**Tokens**、**Agent time**（费用是估算值）。
 
@@ -81,7 +81,7 @@ multica issue rerun-task <run-id>
 
 智能体改 Web 应用时，Issue 侧栏的 **Environments** 区域会列出这条 Issue 的运行启动的服务，按机器分组，点 **Open** 就能打开，**Copy URL** 复制地址。
 
-![Issue 侧栏：关联的 PR 卡片和正在运行的 Environments](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-issue-pr-and-env.1zaqgmqvk9q4t.webp)
+![Issue 侧栏：关联的 PR 卡片和正在运行的 Environments](https://img.ishelpful.com/multica/tutorial-issue-pr-and-env.1zaqgmqvk9q4t.webp)
 
 ### 不用配置：自动识别
 

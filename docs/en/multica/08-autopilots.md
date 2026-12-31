@@ -26,7 +26,7 @@ After reading this, you can use an Autopilot to hand out work automatically on a
    - **Triggers**: a schedule or a webhook.
 3. It's enabled by default once saved. Click **Run now** to run the full flow once anytime, without waiting for the schedule.
 
-![Autopilot detail: Runbook, schedule trigger, and the Run now button](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-autopilot-detail.0hrgv5wu-zg3b.webp)
+![Autopilot detail: Runbook, schedule trigger, and the Run now button](https://img.ishelpful.com/multica/tutorial-autopilot-detail.0hrgv5wu-zg3b.webp)
 
 ## 2. Choose an execution mode
 
@@ -41,7 +41,7 @@ The difference shows most when the runtime is offline: **Create issue** still cr
 
 In the schedule editor, pick the run time, repeat days, time window, and timezone, and preview the upcoming run times. One Autopilot can have several schedules.
 
-![Schedule editor: time, days, timezone, and a preview of the next runs](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/autopilot-schedule.2fy-qmef-fvdb.webp)
+![Schedule editor: time, days, timezone, and a preview of the next runs](https://img.ishelpful.com/multica/autopilot-schedule.2fy-qmef-fvdb.webp)
 
 For more complex rules, write a standard 5-field cron (minute hour day month weekday):
 

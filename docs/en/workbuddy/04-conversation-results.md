@@ -8,7 +8,7 @@ After this page you can follow up and revise results inside the same task, take 
 
 ## 1. The top of the conversation area
 
-![Top of the conversation area: search, share task, open right panel](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/conversation-6.DFW29Ov3.png)
+![Top of the conversation area: search, share task, open right panel](https://img.ishelpful.com/workbuddy/conversation-6.DFW29Ov3.png)
 
 From left to right:
 
@@ -48,7 +48,7 @@ You can mix text, tables and components in one message, or send just the quotes 
 
 If a round isn't right, hover over a message you sent to see **复制** (Copy), **回退** (Rewind) and **编辑** (Edit).
 
-![Hover over your own message to see Copy, Rewind and Edit](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/conversation-rewind-entry.DqdLV2UA.png)
+![Hover over your own message to see Copy, Rewind and Edit](https://img.ishelpful.com/workbuddy/conversation-rewind-entry.DqdLV2UA.png)
 
 | Action | Effect |
 | --- | --- |
@@ -97,7 +97,7 @@ In the built-in browser, click **元素选择与标注** (Select & annotate elem
 
 Hover over an output card in the conversation, or right-click it, to get the action menu:
 
-![Action menu on an output card](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/conversation-link-context-menu.Bi45owNT.png)
+![Action menu on an output card](https://img.ishelpful.com/workbuddy/conversation-link-context-menu.Bi45owNT.png)
 
 | Menu item | What it does |
 | --- | --- |

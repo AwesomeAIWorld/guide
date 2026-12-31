@@ -14,7 +14,7 @@ title: 常见问题与错误码
 2. 点击 **开始检测**，它会逐项检查网络、系统资源、安全软件、环境信息和崩溃日志。检测中关掉弹窗不影响进行。
 3. 检测完成后点弹窗底部的 **导出报告** 或 **定位文件**，拿到 `.txt` 报告（已脱敏），反馈时一并提供。
 
-![帮助菜单中的诊断工具窗口](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/self-check.zbT-hAIU.png)
+![帮助菜单中的诊断工具窗口](https://img.ishelpful.com/workbuddy/self-check.zbT-hAIU.png)
 
 **2. 看错误提示上的按钮**
 
@@ -44,7 +44,7 @@ title: 常见问题与错误码
 
 3. **被安全软件拦截**：临时退出火绒、360 安全卫士、电脑管家、Windows 安全中心后重试。
 
-![登录时可选「在浏览器中打开」或「复制链接」](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/%E7%99%BB%E5%BD%95%E5%A2%9E%E5%BC%BAwork.DWixAFfl.png)
+![登录时可选「在浏览器中打开」或「复制链接」](https://img.ishelpful.com/workbuddy/%E7%99%BB%E5%BD%95%E5%A2%9E%E5%BC%BAwork.DWixAFfl.png)
 
 **更新时提示「检测到应用安装目录下存在用户项目目录」**：到 [WorkBuddy 官网](https://www.workbuddy.cn/#download-section) 手动下载最新安装包覆盖安装。
 
@@ -104,7 +104,7 @@ title: 常见问题与错误码
 
 5.3.0 起 WorkBuddy 内置了网络代理切换，不清楚各选项区别时选 **跟随系统**。
 
-![网络代理设置，可选「跟随系统」](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/setting-proxy.BeePFMya.png)
+![网络代理设置，可选「跟随系统」](https://img.ishelpful.com/workbuddy/setting-proxy.BeePFMya.png)
 
 ## 反馈问题
 

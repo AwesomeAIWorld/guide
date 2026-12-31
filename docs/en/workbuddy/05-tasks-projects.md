@@ -10,7 +10,7 @@ After this chapter you'll be able to find past tasks quickly, use groups to keep
 
 The task list in the left sidebar has three sections from top to bottom: **置顶** (Pinned), **最近** (Recent), and **分组** (Groups). Click a task card to return to its conversation and results. If you keep sending messages in an existing task, WorkBuddy continues from the earlier context. So when a result isn't complete enough, a run failed and needs more information, or you want to build on an old result, you don't need to start over.
 
-![Left task list: Pinned, Recent, Groups](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/task-management-1.CFj05PCS.png)
+![Left task list: Pinned, Recent, Groups](https://img.ishelpful.com/workbuddy/task-management-1.CFj05PCS.png)
 
 Once you have many tasks:
 
@@ -35,7 +35,7 @@ Hover over a task row and click "⋯", or right-click the row, to open its menu.
 - **归档** (Archive): put away tasks you don't need for now; you can find them later under **系统设置** (Settings) > **数据管理** (Data management).
 - **永久删除** (Delete permanently): removes the task from all devices and can't be undone. Deleting a running task stops it first.
 
-![The "⋯" menu on a task row](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/task-management-8.BINYYMbp.png)
+![The "⋯" menu on a task row](https://img.ishelpful.com/workbuddy/task-management-8.BINYYMbp.png)
 
 To handle several tasks at once, right-click a task row, choose **批量操作** (Batch actions), tick the tasks, and use the buttons at the bottom such as **永久删除** (Delete permanently). In batch mode, `X` / `Space` ticks a task, `⌘+A` / `Ctrl+A` selects all, `E` archives, and `Delete` deletes (both ask for confirmation first). Running tasks can't be ticked; wait for them to finish or stop them first.
 
@@ -52,7 +52,7 @@ When you're juggling several projects, groups keep tasks apart. You can also lin
 3. Put tasks into a group: drag a task onto the group, or choose it under **移动到分组** (Move to group) in the "⋯" menu. To take it out, choose **移出分组** (Remove from group). A task keeps its context when it changes group.
 4. Already working in a group and want a separate task: hover over the group and click **新建任务** (New task) on the right. The new task goes into that group automatically.
 
-![Linking folders on your computer to a group](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/task-management-12.DJWnWCWd.png)
+![Linking folders on your computer to a group](https://img.ishelpful.com/workbuddy/task-management-12.DJWnWCWd.png)
 
 A group's right-click menu also has **编辑分组** (Edit group: rename, add or remove folders) and **移除分组** (Remove group). Removing only dissolves the group; it doesn't delete its tasks or local files.
 
@@ -92,7 +92,7 @@ To push several independent changes forward without them interfering (a new feat
 3. Pick a base branch under **Base Branch（基础分支）** (Base Branch); the default is the local main branch (such as main).
 4. Send the prompt and wait for creation to finish (large projects may take tens of seconds to a minute). The Agent then starts automatically.
 
-![Turning on "Use Worktree this time" in the branch menu and choosing a base branch](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/worktree-task-2.DnmKDCpl.png)
+![Turning on "Use Worktree this time" in the branch menu and choosing a base branch](https://img.ishelpful.com/workbuddy/worktree-task-2.DnmKDCpl.png)
 
 WorkBuddy creates a separate directory under `~/WorkBuddy/Worktrees` and a new branch named like `workbuddy/{base-branch}-{8-char random hash}` (for example `workbuddy/main-a3f8c2b1`). These tasks show a fork icon in the list, and clicking the branch badge copies the branch name. The base branch can't be changed after creation, and uncommitted changes aren't carried into the new task.
 

@@ -10,7 +10,7 @@ After this page you can start a new task, pick a working folder, write a clear r
 
 After signing in, go back to WorkBuddy and click **新建任务** (New task).
 
-![Click New task on the main screen](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/firsttask-4.CBNd0JdJ.png)
+![Click New task on the main screen](https://img.ishelpful.com/workbuddy/firsttask-4.CBNd0JdJ.png)
 
 Each conversation is a separate task with its own workspace and context; tasks don't affect each other.
 
@@ -22,7 +22,7 @@ The group decides which folder WorkBuddy reads from and saves to.
 2. In the dropdown, search existing groups, create a new one, or pick a local folder directly.
 3. Once chosen, WorkBuddy reads and writes files in that folder.
 
-![Click Choose group to search, create a group, or pick a local folder](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/createtask-select-group.C3x2JSfP.png)
+![Click Choose group to search, create a group, or pick a local folder](https://img.ishelpful.com/workbuddy/createtask-select-group.C3x2JSfP.png)
 
 You can also skip this and just start; WorkBuddy creates a separate working folder automatically and puts the results there.
 
@@ -71,7 +71,7 @@ First go to **设置** (Settings) > **智能体** (Agent) > **浏览器操控** 
 
 ### Working mode
 
-![Choosing the working mode](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/task-bar-1.DUaf-Nxd.png)
+![Choosing the working mode](https://img.ishelpful.com/workbuddy/task-bar-1.DUaf-Nxd.png)
 
 | Mode | When to use it | How to turn it on |
 | --- | --- | --- |
@@ -131,7 +131,7 @@ When the task finishes:
 2. The files it produced are under **查看所有产物** (View all outputs).
 3. Other files created along the way are under View all outputs > **查看文件夹** (View folder).
 
-![Finding generated files under View all outputs](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/firsttask-10.C8tnUQlC.png)
+![Finding generated files under View all outputs](https://img.ishelpful.com/workbuddy/firsttask-10.C8tnUQlC.png)
 
 ::: tip Tasks sent from your phone
 Tasks sent from mobile (such as the WeChat or WeCom assistant) show up under **助理** (Assistant). See [Use WorkBuddy Remotely](./10-remote-assistant).

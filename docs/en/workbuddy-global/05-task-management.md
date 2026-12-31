@@ -15,7 +15,7 @@ The lower part of the left sidebar lists the tasks you have created, in two sect
 
 Each task card shows the task title, its current status, and the last update time.
 
-![Tasks and Spaces lists in the left sidebar](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/e1007632ac3611f1973852540008be5a.BwhDgwFi.png)
+![Tasks and Spaces lists in the left sidebar](https://img.ishelpful.com/workbuddy-global/e1007632ac3611f1973852540008be5a.BwhDgwFi.png)
 
 What the statuses mean:
 
@@ -39,7 +39,7 @@ When the list grows, use the two buttons at the top of the sidebar:
    - **Filter time**: All time, Today, Last 7 days, Last 30 days
 3. When you are done, click **Reset filters** at the bottom of the panel to see all tasks again.
 
-![Filter panel: by status and by time](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/058dbf7cac3711f1973852540008be5a.D32UeQNq.png)
+![Filter panel: by status and by time](https://img.ishelpful.com/workbuddy-global/058dbf7cac3711f1973852540008be5a.D32UeQNq.png)
 
 ::: tip Find failed tasks fast
 Set the status filter to **Failed** and the time filter to **Last 7 days** to see at a glance which tasks this week need another try.
@@ -62,7 +62,7 @@ Hover over a task card and three shortcut buttons appear on the right:
 | **Share task** | Share the task with others |
 | **Delete task** | Delete the task from the list so it is no longer displayed |
 
-![The More menu on a task card](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/189afd02acce11f1ac0d525400ecee81.QqHmJYty.png)
+![The More menu on a task card](https://img.ishelpful.com/workbuddy-global/189afd02acce11f1ac0d525400ecee81.QqHmJYty.png)
 
 ::: tip Archive or delete?
 If you just want it out of sight, **Archive** it so you can find it again in Data Management. **Delete** only when you're sure you don't need it.
@@ -75,7 +75,7 @@ If you just want it out of sight, **Archive** it so you can find it again in Dat
 3. Click **Delete** or **Archive** at the bottom.
 4. When finished, click the close button on the right of the action bar to exit batch mode.
 
-![Batch mode: select items, then delete or archive](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/27d30ce7acce11f196c6525400074c32.BWGkpaeZ.png)
+![Batch mode: select items, then delete or archive](https://img.ishelpful.com/workbuddy-global/27d30ce7acce11f196c6525400074c32.BWGkpaeZ.png)
 
 ## 5. Manage Workspaces
 

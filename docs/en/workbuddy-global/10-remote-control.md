@@ -26,7 +26,7 @@ The final step is the same for all three platforms:
 2. In the **Remote Channels** section, find the integration card and click **Connect**.
 3. Enter the credentials and click **Connect** again. On success, the card's button changes to **Disconnect**.
 
-![Remote Channels in Assistant Settings: Slack, Telegram, and Discord integration cards](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/b5f9999facfc11f1b876525400380f7d.IcVXHcW4.png)
+![Remote Channels in Assistant Settings: Slack, Telegram, and Discord integration cards](https://img.ishelpful.com/workbuddy-global/b5f9999facfc11f1b876525400380f7d.IcVXHcW4.png)
 
 Below is how to get the credentials for each platform.
 
@@ -38,7 +38,7 @@ Below is how to get the credentials for each platform.
 4. On **Telegram Integration**, click **Connect**. In the **Register Telegram Channel** window, enter the **Bot Token**, leave **API Base URL (optional)** blank, and click **Connect**.
 5. In Telegram, search for your bot, click **Start** (or send `/start`), and start sending tasks.
 
-![Register Telegram Channel window: enter the Bot Token](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/461511b4acff11f1b05552540073fd3b.hhwtf8jZ.png)
+![Register Telegram Channel window: enter the Bot Token](https://img.ishelpful.com/workbuddy-global/461511b4acff11f1b05552540073fd3b.hhwtf8jZ.png)
 
 ::: tip Usage and limits
 - You must click **Start** first, or the bot cannot send you any messages.
@@ -77,7 +77,7 @@ Using an App Manifest configures Socket Mode, permissions, and event subscriptio
 4. **Get the Bot Token**: Go to **OAuth & Permissions** in the left menu, click **Install to Workspace** > **Allow**, and copy the **Bot User OAuth Token** starting with `xoxb-` at the top.
 5. On **Slack Integration**, click **Connect**. In **Register Slack Channel**, enter **Bot Token (xoxb-...)** and **App-Level Token (xapp-...)**, then click **Connect**.
 
-![Register Slack Channel dialog: enter the Bot Token and App-Level Token](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/954464a8acfc11f18477525400df33b8.CNV24KXm.png)
+![Register Slack Channel dialog: enter the Bot Token and App-Level Token](https://img.ishelpful.com/workbuddy-global/954464a8acfc11f18477525400df33b8.CNV24KXm.png)
 
 ::: warning Note
 - Without `connections:write`, Socket Mode cannot connect, and the error is hard to identify.
@@ -96,7 +96,7 @@ You need a server where you have the **Manage Server** permission (or create a n
 4. Go to **OAuth2** > **URL Generator**: under **Scopes**, select `bot`; under **Bot Permissions**, select `View Channels`, `Send Message`, `Read Message History`, and `Attach Files`. Copy the invite link at the bottom, open it in a browser, select the server, and click **Authorize**.
 5. On **Discord Integration**, click **Connect**. In **Register Discord Channel**, enter the **Bot Token**, leave **Proxy (optional)** blank (fill in a proxy only if your network cannot reach Discord directly), and click **Connect**.
 
-![OAuth2 URL Generator: select the bot scope and required permissions](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/7ddef529ad0211f18477525400df33b8.DL5-exZw.png)
+![OAuth2 URL Generator: select the bot scope and required permissions](https://img.ishelpful.com/workbuddy-global/7ddef529ad0211f18477525400df33b8.DL5-exZw.png)
 
 Usage: once the bot shows as online, send it a direct message or mention `@WorkBuddy AI` in a channel. The bot only receives messages in channels it can access.
 

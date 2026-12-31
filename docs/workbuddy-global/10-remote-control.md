@@ -26,7 +26,7 @@ title: 用 Telegram、Slack、Discord 远程使唤
 2. 在 **远程渠道（Remote Channels）** 区块找到对应集成卡片，点击 **连接（Connect）**。
 3. 填入凭证后再点 **连接（Connect）**。成功后卡片按钮变为 **断开连接（Disconnect）**。
 
-![助理设置中的远程渠道：Slack、Telegram、Discord 集成卡片](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/b5f9999facfc11f1b876525400380f7d.IcVXHcW4.png)
+![助理设置中的远程渠道：Slack、Telegram、Discord 集成卡片](https://img.ishelpful.com/workbuddy-global/b5f9999facfc11f1b876525400380f7d.IcVXHcW4.png)
 
 下面分平台说明怎么拿到凭证。
 
@@ -38,7 +38,7 @@ title: 用 Telegram、Slack、Discord 远程使唤
 4. 在 **Telegram 集成（Telegram Integration）** 点 **连接**，在 **注册 Telegram 渠道（Register Telegram Channel）** 窗口填入 **Bot Token**，**API Base URL (optional)** 留空，点 **连接**。
 5. 在 Telegram 里搜索你的 bot，点 **Start**（或发 `/start`），然后就能发任务了。
 
-![注册 Telegram 渠道窗口：填入 Bot Token](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/461511b4acff11f1b05552540073fd3b.hhwtf8jZ.png)
+![注册 Telegram 渠道窗口：填入 Bot Token](https://img.ishelpful.com/workbuddy-global/461511b4acff11f1b05552540073fd3b.hhwtf8jZ.png)
 
 ::: tip 用法与限制
 - 必须先点 **Start**，否则 bot 不会给你发任何消息。
@@ -77,7 +77,7 @@ title: 用 Telegram、Slack、Discord 远程使唤
 4. **拿 Bot Token**：左侧进 **OAuth & Permissions**，点 **Install to Workspace** > **Allow**，复制顶部 `xoxb-` 开头的 **Bot User OAuth Token**。
 5. 在 **Slack 集成（Slack Integration）** 点 **连接**，在 **注册 Slack 渠道（Register Slack Channel）** 填入 **Bot Token (xoxb-...)** 和 **App-Level Token (xapp-...)**，点 **连接**。
 
-![注册 Slack 渠道窗口：填入 Bot Token 和 App-Level Token](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/954464a8acfc11f18477525400df33b8.CNV24KXm.png)
+![注册 Slack 渠道窗口：填入 Bot Token 和 App-Level Token](https://img.ishelpful.com/workbuddy-global/954464a8acfc11f18477525400df33b8.CNV24KXm.png)
 
 ::: warning 注意
 - 漏加 `connections:write`，Socket Mode 连不上，而且报错不好认。
@@ -96,7 +96,7 @@ title: 用 Telegram、Slack、Discord 远程使唤
 4. 左侧进 **OAuth2** > **URL Generator**：**Scopes** 勾 `bot`；**Bot Permissions** 勾 `View Channels`、`Send Message`、`Read Message History`、`Attach Files`。复制底部邀请链接，在浏览器打开，选服务器后点 **Authorize**。
 5. 在 **Discord 集成（Discord Integration）** 点 **连接**，在 **注册 Discord 渠道（Register Discord Channel）** 填 **Bot Token**，**Proxy (optional)** 留空（仅当网络无法直连 Discord 时才填代理），点 **连接**。
 
-![OAuth2 URL Generator：勾选 bot 范围和所需权限](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/7ddef529ad0211f18477525400df33b8.DL5-exZw.png)
+![OAuth2 URL Generator：勾选 bot 范围和所需权限](https://img.ishelpful.com/workbuddy-global/7ddef529ad0211f18477525400df33b8.DL5-exZw.png)
 
 使用：bot 显示在线后，私聊它或在频道里 `@WorkBuddy AI`。bot 只能在它能访问的频道收消息。
 

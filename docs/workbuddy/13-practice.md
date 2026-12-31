@@ -13,7 +13,7 @@ title: 实战案例与上手技巧
 - 模糊：帮我把上次的会议纪要整理一下。
 - 清楚：把 `D:/会议纪要/0320产品评审.docx` 里的会议纪要整理成一份清单，包含：1）每个议题的结论；2）对应的责任人和截止日期；3）标记有争议、未决的事项。用表格输出，不需要开场白。
 
-![提需求的三要素：做什么、有什么、怎么样](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/tip-01-clear-expression.DsXEpbRf.png)
+![提需求的三要素：做什么、有什么、怎么样](https://img.ishelpful.com/workbuddy/tip-01-clear-expression.DsXEpbRf.png)
 
 ::: tip 不知道从哪开始
 先问它：「我想做 XX，你需要我提供哪些信息？」让它帮你列出要准备的输入。
@@ -29,7 +29,7 @@ title: 实战案例与上手技巧
 
 **得到什么**：先给出一张新旧文件名对照表，你回复「确认执行」后才真正改名，并告诉你完成数量和跳过的文件。
 
-![批量重命名前先输出的对照表](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/image-39.CLz1HeVH.png)
+![批量重命名前先输出的对照表](https://img.ishelpful.com/workbuddy/image-39.CLz1HeVH.png)
 
 ::: warning 注意
 批量改名会直接改动文件。重要目录先复制一份，或先拿几个文件试跑；含隐私、密钥、凭证的目录不要直接批量处理。默认权限模式下，高风险动作前会请你确认，见[权限、模型与记忆设置](./06-settings)。
@@ -65,7 +65,7 @@ title: 实战案例与上手技巧
 
 > 请读取这份销售数据，按月份统计各产品线的销售额和利润，分别生成柱状图与折线图，并补充一段结论说明。
 
-![把数据文件拖进对话](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/image-3.0L6YKmy5.png)
+![把数据文件拖进对话](https://img.ishelpful.com/workbuddy/image-3.0L6YKmy5.png)
 
 没有现成数据时，分两轮：先搜集，再出报告。
 
@@ -97,7 +97,7 @@ title: 实战案例与上手技巧
 2. 参考页面里的「WorkBuddy 原生接入流程」，复制第 1 步的命令，粘贴到 WorkBuddy 对话窗口发送，它会自动下载、解析和配置。
 3. 安装完成后，在已安装技能列表中能看到腾讯会议 Skill。
 
-![在对话窗口粘贴腾讯会议 Skill 安装指令](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/image-18.BPXz_56d.png)
+![在对话窗口粘贴腾讯会议 Skill 安装指令](https://img.ishelpful.com/workbuddy/image-18.BPXz_56d.png)
 
 之后直接说：
 

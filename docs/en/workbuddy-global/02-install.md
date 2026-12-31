@@ -21,7 +21,7 @@ Systems that do not meet these requirements cannot start WorkBuddy AI.
 
 1. Go to the [WorkBuddy AI official website](https://www.workbuddy.ai/), select `Windows x64 (ARM64 compatible)` in the **Download WorkBuddy** section, and wait for the installer to finish downloading.
 
-   ![The Download WorkBuddy section on the website; choose Windows x64 (ARM64 compatible)](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/b1b26906ac3111f196c6525400074c32.6igChMDJ.png)
+   ![The Download WorkBuddy section on the website; choose Windows x64 (ARM64 compatible)](https://img.ishelpful.com/workbuddy-global/b1b26906ac3111f196c6525400074c32.6igChMDJ.png)
 
 2. Double-click the downloaded installer to start it.
 3. Select **I agree to this agreement** and click **Next**.
@@ -34,7 +34,7 @@ Systems that do not meet these requirements cannot start WorkBuddy AI.
 
 1. Go to the [WorkBuddy AI official website](https://www.workbuddy.ai/) and click **Download**.
 
-   ![Click Download on the website](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/6effeae4ac2f11f1b62a525400380f7d.BzdGkyEn.png)
+   ![Click Download on the website](https://img.ishelpful.com/workbuddy-global/6effeae4ac2f11f1b62a525400380f7d.BzdGkyEn.png)
 
 2. Allow the download in the browser pop-up and wait for it to finish.
 3. Double-click the downloaded `.dmg` disk image to open the installation window.
@@ -54,7 +54,7 @@ The steps are the same on Windows and Mac:
 3. **Already have an account**: switch to the **Log In** tab and sign in with the same method you registered with.
 4. After a successful sign-in you're returned to the app automatically and can start working.
 
-![The Register tab: select the agreement, then sign up with Google, GitHub, or X](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/039f584fac3211f1a3e5525400df33b8.aPppsFRq.png)
+![The Register tab: select the agreement, then sign up with Google, GitHub, or X](https://img.ishelpful.com/workbuddy-global/039f584fac3211f1a3e5525400df33b8.aPppsFRq.png)
 
 ::: warning Note
 You must first select "I confirm that I have read and understood the Privacy Policy, Data Processing and Security Agreement, and WorkBuddy Code Terms of Service" before you can continue with registration.

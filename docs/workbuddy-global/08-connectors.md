@@ -24,13 +24,13 @@ title: 连接器
 
 连接器需要相应服务的访问权限，授权时请确保授权信息正确；授权后随时可以用开关禁用或断开。
 
-![连接器管理页](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/53a26afbb74d11f19a0f52540073fd3b.n1TGmp_8.png)
+![连接器管理页](https://img.ishelpful.com/workbuddy-global/53a26afbb74d11f19a0f52540073fd3b.n1TGmp_8.png)
 
 ## 3. 在任务里用连接器
 
 不用每次都去管理页：在任务的消息框里就能快捷管理连接器，连好后直接在任务里描述要它做的事，AI 就能访问和操作对应的第三方服务。
 
-![在消息框中快捷管理连接器](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/539f3a92b74d11f198a2525400df33b8.C6iTK_Tf.png)
+![在消息框中快捷管理连接器](https://img.ishelpful.com/workbuddy-global/539f3a92b74d11f198a2525400df33b8.C6iTK_Tf.png)
 
 ::: tip 分工建议
 需要搬运数据时，优先交给连接器，让 AI 只负责加工。
@@ -47,14 +47,14 @@ title: 连接器
 1. 在连接器管理页右上角点 **自定义连接器**。
 2. 按引导配置自定义的 MCP 连接器。
 
-![右上角「自定义连接器」](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/53b5c037b74d11f1a120525400a31896.BhQ9GVTF.png)
+![右上角「自定义连接器」](https://img.ishelpful.com/workbuddy-global/53b5c037b74d11f1a120525400a31896.BhQ9GVTF.png)
 
 ## 5. 断开连接器
 
 1. 在已连接的连接器卡片上，点右侧的 **启用/禁用开关**。
 2. 系统提示 **已断开**，连接器恢复为未连接状态。
 
-![点击开关断开连接器](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/53a88f56b74d11f19413525400074c32.Bzw8_Kqn.png)
+![点击开关断开连接器](https://img.ishelpful.com/workbuddy-global/53a88f56b74d11f19413525400074c32.Bzw8_Kqn.png)
 
 ::: tip 撤销 QQ 邮箱授权
 如需撤销 QQ 邮箱授权，可前往 QQ 邮箱 App 的 **设置** > **账号** > **安全管理** > **应用授权** 中操作。

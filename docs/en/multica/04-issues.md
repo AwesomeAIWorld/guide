@@ -54,7 +54,7 @@ Deleting an issue can't be undone: its comments, attachments, and linked records
 3. Before sending, glance at the trigger preview under the input: which agents will start, why each is triggered, and whether any can't be run by you. To skip an agent, untick it; no need to delete its name.
 4. After you send, an online runtime usually claims the run right away; if the runtime is offline, the run waits in the queue.
 
-![@Reviewer in the comment box, with the trigger preview showing Will start when sent](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-comment-mention-reviewer.07c3vme2y7za4.webp)
+![@Reviewer in the comment box, with the trigger preview showing Will start when sent](https://img.ishelpful.com/multica/tutorial-comment-mention-reviewer.07c3vme2y7za4.webp)
 
 To see which run produced an agent's comment, click the **Open full log** icon in the comment's header.
 

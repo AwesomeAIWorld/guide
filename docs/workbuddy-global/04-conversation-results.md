@@ -42,7 +42,7 @@ title: 任务对话与查看结果
 3. **历史提问**：查看任务内的历史提问，点击即可跳转。
 4. **产物面板**：打开右侧边栏，查看产物、全部文件、文件变更和内置浏览器。
 
-![对话区顶部：对话内搜索、分享、历史提问、产物面板](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/4a8d0efdb75111f1b0f7525400ecee81.CSjab47S.png)
+![对话区顶部：对话内搜索、分享、历史提问、产物面板](https://img.ishelpful.com/workbuddy-global/4a8d0efdb75111f1b0f7525400ecee81.CSjab47S.png)
 
 ## 4. 打开右侧结果区
 
@@ -54,7 +54,7 @@ title: 任务对话与查看结果
 | **工作空间文件** | 以目录树浏览当前任务工作空间里的所有文件 |
 | **变更** | 查看本次任务记录到的文件修改，用差异视图对比修改前后 |
 
-![结果区左上角的视图切换：概览、工作空间文件、变更](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/76d201c6ace111f1a79d525400370dda.Dg0tU68g.png)
+![结果区左上角的视图切换：概览、工作空间文件、变更](https://img.ishelpful.com/workbuddy-global/76d201c6ace111f1a79d525400370dda.Dg0tU68g.png)
 
 生成的文件会以页签形式排在结果区顶部，点页签右侧的 `+` 可以打开更多文件。右上角和文件标题栏还有：
 
@@ -74,7 +74,7 @@ title: 任务对话与查看结果
 3. **网页**：如果生成的是网页、页面原型或本地启动的 Web 应用，预览区会显示当前页面地址和刷新入口，可以实时查看页面结构、样式和交互。
 4. **改动**：涉及代码、脚本或配置时，先在 **变更** 里看清涉及哪些文件、每个文件改了什么，再接受结果。
 
-![变更视图：修改的文件列表与具体改动](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/b55ea066ace111f1973852540008be5a.DsV0Q1H2.png)
+![变更视图：修改的文件列表与具体改动](https://img.ishelpful.com/workbuddy-global/b55ea066ace111f1973852540008be5a.DsV0Q1H2.png)
 
 ::: warning 注意
 - 变更视图只用于核对本次任务的改动，不是备份，也不是完整的版本历史；外部程序或手动在别处做的修改不一定出现在这里。非 Git 工作空间里，变更视图可能为空或信息有限。处理重要文件前仍要自己备份。
@@ -86,7 +86,7 @@ title: 任务对话与查看结果
 1. 单击文件标题栏右侧的分享图标，打开分享弹窗。
 2. 弹窗显示待分享的文件名，选择去向：**X**、**Facebook**、**Telegram**、**Discord**、**Slack**，或 **Link**（复制分享链接）、**Browser**（在浏览器中打开）。
 
-![分享弹窗：X、Facebook、Telegram、Discord、Slack、Link、Browser](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/c32148a1ace111f1973852540008be5a.C0wgCNHn.png)
+![分享弹窗：X、Facebook、Telegram、Discord、Slack、Link、Browser](https://img.ishelpful.com/workbuddy-global/c32148a1ace111f1973852540008be5a.C0wgCNHn.png)
 
 ::: warning 注意
 选择任意一种分享方式，系统都会**自动生成公开链接**，拿到链接的人都能访问文件内容。分享前确认文件里没有敏感信息。

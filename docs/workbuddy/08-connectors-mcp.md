@@ -15,7 +15,7 @@ title: 连接器、MCP 与插件
 3. 按页面提示完成登录、授权或其他配置。
 4. 卡片名称旁出现绿色圆点、右侧显示 **去对话**，就说明连接好了。
 
-![连接器管理页面](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/connector-management-page.1yj5GbzF.png)
+![连接器管理页面](https://img.ishelpful.com/workbuddy/connector-management-page.1yj5GbzF.png)
 
 不想翻页面，也可以直接在对话里说「帮我安装 QQ 邮箱连接器」，WorkBuddy 会引导你装好并授权。
 
@@ -47,7 +47,7 @@ title: 连接器、MCP 与插件
 - **执行中按需连接**：任务用到还没连接的服务时，输入框上方会出现连接引导卡片，点它完成授权后任务自动继续，不用重新发起。
 - **在定时任务里引用**：新建或编辑定时任务时，点提示词输入框左下角的 **+**，在 **插件** 入口中选择插件，插件里的连接器能力会随任务一起生效。
 
-![输入框左下角 + > 连接器，开启要用的连接器](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/connector-plus-enable.aVAh6S_5.png)
+![输入框左下角 + > 连接器，开启要用的连接器](https://img.ishelpful.com/workbuddy/connector-plus-enable.aVAh6S_5.png)
 
 连接好之后，直接用自然语言描述要做的事即可。连接器以你本人的身份和授权范围操作，涉及对外发送邮件、修改内容时，先确认对象和内容再让它执行。
 
@@ -87,7 +87,7 @@ title: 连接器、MCP 与插件
 4. **看状态灯**：保存后 MCP Server 显示绿色表示连接成功；红色表示配置异常，检查配置内容、命令环境或地址。
 5. **直接使用**：用自然语言说需求，例如「请通过企业微信机器人通知：正式产品已发布，请 @xxxx 进行验收。」把通知对象、内容、是否需要 @ 说清楚，效果更稳定。
 
-![MCP 服务器配置入口](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/image-28.Bh--Bb68.png)
+![MCP 服务器配置入口](https://img.ishelpful.com/workbuddy/image-28.Bh--Bb68.png)
 
 MCP 配置分两级，按用途选：
 
@@ -115,7 +115,7 @@ WebHook URL 就是机器人的调用凭证，不要泄露。配置失败时，�
 3. 在已安装列表中点插件卡片，可以 **更新** 到最新版本、**启用 / 禁用**；选择 **管理** 可查看详细说明，卸载也在管理页面里操作。
 4. 内置插件不够用时，在插件页面点 **+**，输入第三方插件市场的地址，确认后就能浏览和安装其中的插件。
 
-![插件市场：浏览并一键安装插件](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/image-22.Gn2jdprE.png)
+![插件市场：浏览并一键安装插件](https://img.ishelpful.com/workbuddy/image-22.Gn2jdprE.png)
 
 ::: tip 提示
 上面的 **插件** 入口照官方插件与 MCP 文档的写法，不同版本的客户端入口位置可能不同，以实际界面为准。

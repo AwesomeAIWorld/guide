@@ -56,11 +56,11 @@ Orca 里每个智能体都可以用两种界面运行：
 3. 分屏可以嵌套，比如左边智能体终端、右上 diff、右下浏览器。
 4. 在空的分屏窗格里按 `/`，搜索智能体或文件，方向键选择、`Enter` 打开。
 
-![左右分屏：左边智能体终端，右边编辑器标签页](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/orca/orca-split-screen.jpg)
+![左右分屏：左边智能体终端，右边编辑器标签页](https://img.ishelpful.com/orca/orca-split-screen.jpg)
 
 终端标签页还能在内部分屏：打开终端标签菜单选 **Split Pane Right** 或 **Split Pane Down**。
 
-![一个终端标签页内部分成多个窗格](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/orca/ghostty-style-terminal.jpg)
+![一个终端标签页内部分成多个窗格](https://img.ishelpful.com/orca/ghostty-style-terminal.jpg)
 
 几个实用细节：
 

@@ -13,7 +13,7 @@ Click **定时任务** (Scheduled Tasks) in the left navigation bar. The page ha
 - **定时任务** (Scheduled Tasks): manage all your tasks. On your first visit it suggests common templates.
 - **运行记录** (Run History): see every run of every task.
 
-![Scheduled Tasks page with the Scheduled Tasks and Run History tabs](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/automation-guide-2.BpxP6Odd.png)
+![Scheduled Tasks page with the Scheduled Tasks and Run History tabs](https://img.ishelpful.com/workbuddy/automation-guide-2.BpxP6Odd.png)
 
 Tasks come from three sources: **本地** (Local, runs in the desktop client on this computer), **项目** (Project, created inside a project and managed there), and **云端** (Cloud, runs in a cloud sandbox, so your computer does not need to be online).
 
@@ -41,7 +41,7 @@ From the drop-down, choose **从模板新建** (New from template) and click a t
 
 Click **新建** (New) in the top right, fill in the edit window and click **确定** (OK):
 
-![Edit window for manually creating a scheduled task](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/automation-guide-5.Coc5v0uZ.png)
+![Edit window for manually creating a scheduled task](https://img.ishelpful.com/workbuddy/automation-guide-5.Coc5v0uZ.png)
 
 1. **任务名称** (Task name) and **提示词** (Prompt): state the goal and the output you want. At the bottom of the prompt box you can pick a model, and click **+** to add experts, skills and connectors.
 2. **选择分组** (Choose group): decides which directory the task runs in and where files are saved.
@@ -67,7 +67,7 @@ Local scheduled tasks run in the desktop client on this computer. Do not shut do
 
 Click a task card to open its run page. **运行记录** (Run History) in the right sidebar lists every run, newest first, with the next run time at the bottom. Open any run to see the details and keep asking follow-up questions in the input box at the bottom.
 
-![Task run page with Run History in the right sidebar](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/automation-guide-11.BqTkIm8s.png)
+![Task run page with Run History in the right sidebar](https://img.ishelpful.com/workbuddy/automation-guide-11.BqTkIm8s.png)
 
 - If the last run failed, a red failure mark appears next to the title; hover over it to see why.
 - Open a failed record in the Run History tab to see the reason and suggested fix. Common ones: connector not authorized, login expired, computer offline so the run time was missed, model queue retries used up. A model-queue failure is retried automatically first, and is only marked failed after several retries.
@@ -77,7 +77,7 @@ Click a task card to open its run page. **运行记录** (Run History) in the ri
 
 1. In the bottom left of the new or edit window, turn on **消息推送到企业微信** (Push messages to WeCom).
 
-   ![The "Push messages to WeCom" switch in the edit window](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/automation-wecom-switch.CcFKNX4c.png)
+   ![The "Push messages to WeCom" switch in the edit window](https://img.ishelpful.com/workbuddy/automation-wecom-switch.CcFKNX4c.png)
 
 2. If the assistant is already bound to a WeCom bot via **WebSocket 长连接** (WebSocket long connection), the switch turns on right away.
 3. If it is not bound yet, click **连接** (Connect) in the prompt > **获取企业微信二维码** (Get WeCom QR code), and scan it with WeCom (if you have no account, click **去注册** (Register)).

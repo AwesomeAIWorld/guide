@@ -56,11 +56,11 @@ Each tab holds one thing: a terminal, Chat, editor, browser, diff, or PR. Drag a
 3. Splits can be nested, for example an agent terminal on the left, a diff at top right, and a browser at bottom right.
 4. In an empty split pane, press `/` to search for an agent or file; use the arrow keys to choose and `Enter` to open.
 
-![Side-by-side split: agent terminal on the left, editor tab on the right](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/orca/orca-split-screen.jpg)
+![Side-by-side split: agent terminal on the left, editor tab on the right](https://img.ishelpful.com/orca/orca-split-screen.jpg)
 
 Terminal tabs can also split internally: open the terminal tab's menu and choose **Split Pane Right** or **Split Pane Down**.
 
-![One terminal tab split into several panes](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/orca/ghostty-style-terminal.jpg)
+![One terminal tab split into several panes](https://img.ishelpful.com/orca/ghostty-style-terminal.jpg)
 
 A few practical details:
 

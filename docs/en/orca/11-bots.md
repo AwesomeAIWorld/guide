@@ -40,7 +40,7 @@ A few things worth knowing:
 - **When it needs you**: requests like decisions, sign-ins, and approvals show up in **Needs you** on the bot's **Home**; pick its suggested reply or write your own.
 - Typing `@` in another agent's chat mentions a bot, but that only tells the other agent who the bot is; it doesn't start it.
 
-![A bot's chat and Home panel: Needs you, in-progress items, and automations](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/orca/needs-you.webp)
+![A bot's chat and Home panel: Needs you, in-progress items, and automations](https://img.ishelpful.com/orca/needs-you.webp)
 
 ## 3. Have it work on a schedule
 

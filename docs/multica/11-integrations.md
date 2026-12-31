@@ -114,7 +114,7 @@ Token 一旦泄露，用 @BotFather 吊销，再用新 Token 重新连接。
 2. 用**你自己的**微信扫码并在手机上确认。如果要求输入数字验证码，填进对话框。二维码最多有效 5 分钟。
 3. 在微信里给 Bot 发一条新的私聊消息。
 
-![在智能体的 Messaging 里连接微信：扫码登录](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/qr-login.2rm0ht-1crz5_.png)
+![在智能体的 Messaging 里连接微信：扫码登录](https://img.ishelpful.com/multica/qr-login.2rm0ht-1crz5_.png)
 
 扫码的微信账号会绑定到打开这个对话框的 Multica 用户，消息按你的权限执行。不要把二维码给别人扫；其他微信账号和群消息都不会被接收。回复是纯文本，不会流式更新。
 
@@ -170,7 +170,7 @@ Slack 有几处不同：列命令要发 `@Multica /help`；原生 `/issue` 会�
 2. 在 GitHub 里选账号或组织，授权全部或部分仓库。
 3. 回到 Multica，核对账号和工作区，点 **Connect**。这一步完成才算连上。
 
-![Settings → Code：GitHub 已连接、已登记仓库、合并后改状态设置](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-repo-settings.13abypduvzakv.webp)
+![Settings → Code：GitHub 已连接、已登记仓库、合并后改状态设置](https://img.ishelpful.com/multica/tutorial-repo-settings.13abypduvzakv.webp)
 
 **让 PR 挂到 Issue**：最简单的是把 Issue 编号写进分支名或 PR 标题，例如 Issue `MUL-123`：
 

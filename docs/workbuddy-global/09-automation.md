@@ -10,7 +10,7 @@ title: 定时任务
 
 点击左侧导航栏的 **自动化**，这里能看到已配置的任务、任务状态和历史执行记录。创建任务有三种方式：从模板改、手动填写、在对话里直接说。
 
-![自动化页面与任务模板](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/7583354cb74411f1a83052540008be5a.ByzQhNa-.png)
+![自动化页面与任务模板](https://img.ishelpful.com/workbuddy-global/7583354cb74411f1a83052540008be5a.ByzQhNa-.png)
 
 ## 2. 方式一：从模板入手（最快）
 
@@ -25,7 +25,7 @@ title: 定时任务
 
 点击页面上的 **添加**，在弹窗里逐项填写：
 
-![新建自动化任务弹窗：名称、提示词、工作空间、权限、执行时间与有效期](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/5caae213b74411f18492525400380f7d.d9gT8Wl7.png)
+![新建自动化任务弹窗：名称、提示词、工作空间、权限、执行时间与有效期](https://img.ishelpful.com/workbuddy-global/5caae213b74411f18492525400380f7d.d9gT8Wl7.png)
 
 1. **名称**：写上任务内容，方便区分，如「每日 AI 简报」。
 2. **提示词**：写清任务目标、资料来源、处理范围和输出要求。

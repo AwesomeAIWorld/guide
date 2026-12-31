@@ -31,7 +31,7 @@ title: 技能与专家
 2. 把技能包拖进来，或点 **选择文件** 选中本地技能包。
 3. 系统先做安全检测：非高风险自动继续安装，高风险始终需要你手动确认。之后自动完成配置。
 
-![上传技能：拖拽或选择本地技能包](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/76977b34b74111f1a120525400a31896.DfUcT6ad.png)
+![上传技能：拖拽或选择本地技能包](https://img.ishelpful.com/workbuddy-global/76977b34b74111f1a120525400a31896.DfUcT6ad.png)
 
 **查找技能**（不知道装什么时）：
 
@@ -65,9 +65,9 @@ title: 技能与专家
 3. 在卡片上点 **召唤**，或在详情里点 **立即召唤**，进入对话界面。
 4. 在输入框写任务。如果已预填任务示例，先改成你的需求再发送——召唤专家不等于已经提交任务。
 
-![专家中心：按分类浏览或搜索](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/b87f68fdb74e11f19a0f52540073fd3b.Dq9maGTY.png)
+![专家中心：按分类浏览或搜索](https://img.ishelpful.com/workbuddy-global/b87f68fdb74e11f19a0f52540073fd3b.Dq9maGTY.png)
 
-![点「召唤」进入对话](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/b889659db74e11f19a0f52540073fd3b.BF1VkB62.png)
+![点「召唤」进入对话](https://img.ishelpful.com/workbuddy-global/b889659db74e11f19a0f52540073fd3b.BF1VkB62.png)
 
 怎么写任务：
 

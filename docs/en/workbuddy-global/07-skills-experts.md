@@ -31,7 +31,7 @@ Click **Add Skill**. There are two ways:
 2. Drag the skill package in, or click **Select File** and choose a local skill package.
 3. A security check runs first: non-high-risk skills continue installing automatically, while high-risk ones always need your manual confirmation. Configuration then completes automatically.
 
-![Upload Skill: drag in or select a local skill package](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/76977b34b74111f1a120525400a31896.DfUcT6ad.png)
+![Upload Skill: drag in or select a local skill package](https://img.ishelpful.com/workbuddy-global/76977b34b74111f1a120525400a31896.DfUcT6ad.png)
 
 **Find Skills** (when you don't know what to install):
 
@@ -65,9 +65,9 @@ Disable it if you just don't need it for now; uninstall only when you're sure yo
 3. Click **Summon** on the card, or **Summon Now** in the details, to go to the conversation page.
 4. Enter your task in the input box. If a task example is pre-filled, edit it to fit your needs before sending. Summoning an expert does not submit a task.
 
-![Expert Center: browse by category or search](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/b87f68fdb74e11f19a0f52540073fd3b.Dq9maGTY.png)
+![Expert Center: browse by category or search](https://img.ishelpful.com/workbuddy-global/b87f68fdb74e11f19a0f52540073fd3b.Dq9maGTY.png)
 
-![Click Summon to start a conversation](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/b889659db74e11f19a0f52540073fd3b.BF1VkB62.png)
+![Click Summon to start a conversation](https://img.ishelpful.com/workbuddy-global/b889659db74e11f19a0f52540073fd3b.BF1VkB62.png)
 
 How to write the task:
 

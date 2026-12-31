@@ -34,7 +34,7 @@ Image input means the model can understand images, not that it can generate or e
 4. Click **Test Connection**. If it fails, check the address, API key, model access permissions, and account quota.
 5. After saving, select the model under the **Custom Models** group in the conversation's model selector, then verify the capabilities you need with a simple task.
 
-![System Settings > Models: custom model list](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/dc67b2cbb74511f1a83052540008be5a.BUBDUL4a.png)
+![System Settings > Models: custom model list](https://img.ishelpful.com/workbuddy-global/dc67b2cbb74511f1a83052540008be5a.BUBDUL4a.png)
 
 ::: tip Common pitfalls
 - Custom models use the OpenAI-compatible Chat Completions API. An API that returns text is not automatically suitable for every task.
@@ -56,7 +56,7 @@ http://localhost:11434/v1/chat/completions
 
 3. No API Key is needed. Configure image input and tool calling according to the model's actual capabilities, then test the connection.
 
-![Selecting Ollama to connect a local model](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/fe94777db74511f19d60525400370dda.BpYPf-n_.png)
+![Selecting Ollama to connect a local model](https://img.ishelpful.com/workbuddy-global/fe94777db74511f19d60525400370dda.BpYPf-n_.png)
 
 ::: warning Note
 Make sure you're using a locally downloaded model, not a cloud model called through Ollama. Web search, connectors, and other online services may still access the network, so a local model does not mean task data never leaves your computer.
@@ -77,7 +77,7 @@ Go to **Avatar** > **Settings** > **System Settings**. The settings to look at f
 | Skills and Agents | **Auto-Installing Trusted Skills** | Only decides whether a skill installs automatically after passing the check. Security checks are never skipped, and high-risk items always need manual confirmation |
 | Skills and Agents | **Agent Team Management** | When off, every task is handled by a single agent. Expert teams you summon in the Expert Center are not affected |
 
-![Operation: Allow Running When Locked](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/aa9efd7cb74f11f1a83052540008be5a.D6QjusbT.png)
+![Operation: Allow Running When Locked](https://img.ishelpful.com/workbuddy-global/aa9efd7cb74f11f1a83052540008be5a.D6QjusbT.png)
 
 In **Memory and Evolution** you can toggle **Local Memory** and **Generate Conversation Memory**, view saved memories in **Manage Memory**, and **Import** memories from other AI systems such as ChatGPT and Claude.
 
@@ -89,7 +89,7 @@ In **Memory and Evolution** you can toggle **Local Memory** and **Generate Conve
 
 Go to **Avatar** > **System Settings** > **Data Management**. This is where you view shared files, shared tasks, and archived tasks (tasks you archived from the task list end up here).
 
-![System Settings > Data Management](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/e9fb2c98b74e11f18492525400380f7d.DDR-6qgH.png)
+![System Settings > Data Management](https://img.ishelpful.com/workbuddy-global/e9fb2c98b74e11f18492525400380f7d.DDR-6qgH.png)
 
 **Shared Files** lists the file name, associated task, and when the share was created. You can:
 

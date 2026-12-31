@@ -10,7 +10,7 @@ title: 开启第一个任务
 
 登录后回到 WorkBuddy，点击 **新建任务**。
 
-![主界面点击新建任务](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/firsttask-4.CBNd0JdJ.png)
+![主界面点击新建任务](https://img.ishelpful.com/workbuddy/firsttask-4.CBNd0JdJ.png)
 
 每个对话就是一个独立任务，各自有独立的工作空间和上下文，互不影响。
 
@@ -22,7 +22,7 @@ title: 开启第一个任务
 2. 在下拉里搜索已有分组、新建分组，或直接选择一个本地文件夹。
 3. 选好后，WorkBuddy 会基于这个目录读写文件。
 
-![点击「选择分组」，可搜索、新建分组或选择本地文件夹](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/createtask-select-group.C3x2JSfP.png)
+![点击「选择分组」，可搜索、新建分组或选择本地文件夹](https://img.ishelpful.com/workbuddy/createtask-select-group.C3x2JSfP.png)
 
 不选也可以直接开始，系统会自动创建一个独立的工作目录，结果生成在那里。
 
@@ -71,7 +71,7 @@ title: 开启第一个任务
 
 ### 工作模式
 
-![工作模式选择](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/task-bar-1.DUaf-Nxd.png)
+![工作模式选择](https://img.ishelpful.com/workbuddy/task-bar-1.DUaf-Nxd.png)
 
 | 模式 | 什么时候用 | 怎么开 |
 | --- | --- | --- |
@@ -129,7 +129,7 @@ title: 开启第一个任务
 2. 生成的目标文件在 **查看所有产物** 里。
 3. 任务过程中产生的其他文件，在 **查看所有产物** > **查看文件夹** 里。
 
-![在查看所有产物中找到生成的文件](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/firsttask-10.C8tnUQlC.png)
+![在查看所有产物中找到生成的文件](https://img.ishelpful.com/workbuddy/firsttask-10.C8tnUQlC.png)
 
 ::: tip 从手机发的任务
 从移动端（如微信助理、企微助理）发来的任务，在 **助理** 里查看，详见 [远程使唤 WorkBuddy](./10-remote-assistant)。

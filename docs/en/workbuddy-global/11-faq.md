@@ -47,7 +47,7 @@ Keep your API key private. Enter it only in model settings, and never include it
 
 1. **No default browser is set.** Sign-in opens in your browser. If the browser doesn't open automatically, the sign-in screen lets you copy the login link into your browser or retry signing in.
 
-![Sign-in screen: copy the login link or retry sign-in when the browser doesn't open](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/3f9c0d57b7e011f1a120525400a31896.CQOJc9OT.png)
+![Sign-in screen: copy the login link or retry sign-in when the browser doesn't open](https://img.ishelpful.com/workbuddy-global/3f9c0d57b7e011f1a120525400a31896.CQOJc9OT.png)
 
 2. **No permission on the account folder.** Check whether the directory owner is the current user (confirm with `whoami`). If not, authorize it, then quit WorkBuddy, reopen it, and sign in again.
 
@@ -104,7 +104,7 @@ icacls $path /grant "${user}:(OI)(CI)F" /T
 1. Click your avatar in the lower-left corner and select **Help and Feedback** to open the **Feedback** window (or go to **Avatar > System Settings > About > Submit Feedback**).
 2. Describe the issue, add screenshots as needed (up to 6, each no larger than 10 MB), choose whether to upload logs, and click **Submit**.
 
-![Feedback window: description, image upload, and the upload logs option](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/4003226bb74911f19a0f52540073fd3b.BkiJHtFO.png)
+![Feedback window: description, image upload, and the upload logs option](https://img.ishelpful.com/workbuddy-global/4003226bb74911f19a0f52540073fd3b.BkiJHtFO.png)
 
 Include: the error code and full message, the time and your time zone, your WorkBuddy AI version (**Avatar > System Settings > About > Current Version**), operating system, network type, steps to reproduce, and what you've already tried. For remote use from your phone, also name the messaging channel and the computer environment.
 

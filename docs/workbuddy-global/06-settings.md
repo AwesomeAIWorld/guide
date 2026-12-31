@@ -34,7 +34,7 @@ title: 模型与系统设置
 4. 点 **测试连接**。失败就检查地址、密钥、模型访问权限和账户额度。
 5. 保存后，在对话的模型选择器里，**自定义模型** 分组下选中它，再用一个简单任务验证需要的能力。
 
-![系统设置 > 模型：自定义模型列表](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/dc67b2cbb74511f1a83052540008be5a.BUBDUL4a.png)
+![系统设置 > 模型：自定义模型列表](https://img.ishelpful.com/workbuddy-global/dc67b2cbb74511f1a83052540008be5a.BUBDUL4a.png)
 
 ::: tip 几个容易踩的坑
 - 自定义模型走 OpenAI 兼容的 Chat Completions API，接口能返回文本不代表适合所有任务。
@@ -56,7 +56,7 @@ http://localhost:11434/v1/chat/completions
 
 3. 无需填 API Key。按模型实际能力配置图片输入、工具调用，再测试连接。
 
-![选择 Ollama 接入本地模型](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/fe94777db74511f19d60525400370dda.BpYPf-n_.png)
+![选择 Ollama 接入本地模型](https://img.ishelpful.com/workbuddy-global/fe94777db74511f19d60525400370dda.BpYPf-n_.png)
 
 ::: warning 注意
 确认用的是本地下载的模型，而不是经 Ollama 调用的云端模型。联网搜索、连接器等仍可能访问网络，接入本地模型不等于数据完全不出电脑。
@@ -77,7 +77,7 @@ http://localhost:11434/v1/chat/completions
 | 技能与智能体 | **自动安装可信技能** | 只决定检测通过后是否自动装；安全检测不会跳过，高风险项始终要手动确认 |
 | 技能与智能体 | **智能体团队管理** | 关掉后所有任务由单个智能体处理；不影响你在专家中心召唤的专家团 |
 
-![运行：允许锁屏运行](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/aa9efd7cb74f11f1a83052540008be5a.D6QjusbT.png)
+![运行：允许锁屏运行](https://img.ishelpful.com/workbuddy-global/aa9efd7cb74f11f1a83052540008be5a.D6QjusbT.png)
 
 **记忆与进化** 一组可开关 **本地记忆**、**生成对话记忆**，在 **管理记忆** 里查看已保存的记忆，也能从 ChatGPT、Claude 等 **导入** 记忆。
 
@@ -89,7 +89,7 @@ http://localhost:11434/v1/chat/completions
 
 入口：**头像** > **系统设置** > **数据管理**。这里集中查看已分享的文件、已分享的任务和已归档的任务（在任务列表里归档的任务在这里找）。
 
-![系统设置 > 数据管理](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/e9fb2c98b74e11f18492525400380f7d.DDR-6qgH.png)
+![系统设置 > 数据管理](https://img.ishelpful.com/workbuddy-global/e9fb2c98b74e11f18492525400380f7d.DDR-6qgH.png)
 
 在 **分享的文件** 里能看到文件名称、关联任务和分享时间，可以：
 

@@ -13,7 +13,7 @@ title: 定时任务
 - **定时任务**：管理全部任务，首次进入会推荐常用模板。
 - **运行记录**：查看所有任务的历次运行情况。
 
-![定时任务页面：定时任务与运行记录两个标签页](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/automation-guide-2.BpxP6Odd.png)
+![定时任务页面：定时任务与运行记录两个标签页](https://img.ishelpful.com/workbuddy/automation-guide-2.BpxP6Odd.png)
 
 任务有三种来源：**本地**（在本机客户端执行）、**项目**（在项目里创建，需到对应项目管理）、**云端**（在云端沙箱执行，电脑不用在线）。
 
@@ -39,7 +39,7 @@ title: 定时任务
 
 点击右上角 **新建**，在编辑窗口填写后点 **确定**：
 
-![手动新建定时任务的编辑窗口](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/automation-guide-5.Coc5v0uZ.png)
+![手动新建定时任务的编辑窗口](https://img.ishelpful.com/workbuddy/automation-guide-5.Coc5v0uZ.png)
 
 1. **任务名称**、**提示词**：写清任务目标和输出要求。提示词输入框底部可选模型，点 **+** 添加专家、技能和连接器。
 2. **选择分组**：决定任务在哪个目录执行、文件存哪。
@@ -65,7 +65,7 @@ title: 定时任务
 
 点击任务卡片进入运行页面：右侧 **运行记录** 按时间倒序列出每次运行，底部显示下次运行时间；点开任意一次可查看详情，并在底部输入框里继续追问。
 
-![任务运行页面与右侧运行记录](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/automation-guide-11.BqTkIm8s.png)
+![任务运行页面与右侧运行记录](https://img.ishelpful.com/workbuddy/automation-guide-11.BqTkIm8s.png)
 
 - 上次失败的任务，标题旁会出现红色失败标识，悬停看原因。
 - 在 **运行记录** 标签页点开失败记录，可看到原因和处理建议，常见的有：连接器未授权、登录已失效、电脑离线错过执行时间、模型排队重试耗尽。模型排队失败会先自动重试，多次仍失败才标记失败。
@@ -75,7 +75,7 @@ title: 定时任务
 
 1. 在新建或编辑窗口左下角，打开 **消息推送到企业微信**。
 
-   ![编辑窗口中的「消息推送到企业微信」开关](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/automation-wecom-switch.CcFKNX4c.png)
+   ![编辑窗口中的「消息推送到企业微信」开关](https://img.ishelpful.com/workbuddy/automation-wecom-switch.CcFKNX4c.png)
 
 2. 如果助理已用 **WebSocket 长连接** 绑定企业微信机器人，开关直接生效。
 3. 尚未绑定时，点提示里的 **连接** > **获取企业微信二维码**，用企业微信扫码接入（没有账号可点 **去注册**）。

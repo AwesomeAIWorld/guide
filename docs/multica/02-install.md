@@ -68,7 +68,7 @@ multica setup
 
 4. `multica setup` 会打开浏览器完成登录，然后让守护进程在后台运行。守护进程上线后，弹窗通常在一分钟内检测到这台电脑。
 
-![Add a computer 弹窗：两条命令和等待检测提示](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/quickstart-add-computer.2eekdhyr3drs4.webp)
+![Add a computer 弹窗：两条命令和等待检测提示](https://img.ishelpful.com/multica/quickstart-add-computer.2eekdhyr3drs4.webp)
 
 两种常见情况：
 
@@ -83,7 +83,7 @@ multica setup
 
 打开 **Team → Runtimes** 页面，你的编程工具应该出现在这台电脑下面，并显示在线。看到这一步，就可以去创建智能体了。
 
-![Team → Runtimes：这台电脑显示 Online](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/multica/tutorial-runtimes-list.1fjra4ujal8bj.webp)
+![Team → Runtimes：这台电脑显示 Online](https://img.ishelpful.com/multica/tutorial-runtimes-list.1fjra4ujal8bj.webp)
 
 刚装了新工具却没出现？正在运行的守护进程每两分钟检查一次新工具。想立刻检测：
 

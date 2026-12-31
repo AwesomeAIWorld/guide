@@ -42,7 +42,7 @@ Along with the task title, the top of the conversation area has four actions:
 3. **History**: view previous requests in the task and click one to jump to it.
 4. **Artifacts panel**: open the right sidebar to view artifacts, all files, file changes, and the built-in browser.
 
-![The conversation top bar: search, Share, History, Artifacts panel](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/4a8d0efdb75111f1b0f7525400ecee81.CSjab47S.png)
+![The conversation top bar: search, Share, History, Artifacts panel](https://img.ishelpful.com/workbuddy-global/4a8d0efdb75111f1b0f7525400ecee81.CSjab47S.png)
 
 ## 4. Open the results panel
 
@@ -54,7 +54,7 @@ Inside a task, click **Expand Right Sidebar** (the artifacts panel) in the upper
 | **Workspace Files** | A directory tree of everything in the task's workspace |
 | **Changes** | File changes recorded during the task, with a diff view of before and after |
 
-![The view switch in the results panel: Overview, Workspace Files, Changes](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/76d201c6ace111f1a79d525400370dda.Dg0tU68g.png)
+![The view switch in the results panel: Overview, Workspace Files, Changes](https://img.ishelpful.com/workbuddy-global/76d201c6ace111f1a79d525400370dda.Dg0tU68g.png)
 
 Generated files appear as tabs across the top of the panel; click the `+` next to the tabs to open more files. The upper-right corner and the file title bar also offer:
 
@@ -74,7 +74,7 @@ Not every new or changed file counts as an artifact; process files and intermedi
 3. **Web pages**: if the task produced a web page, a page prototype, or a locally running web app, the preview shows the current URL and a refresh option so you can see the structure, styles, and interactions live.
 4. **Changes**: for code, scripts, or configuration, look in **Changes** first to see which files were touched and what changed in each before you accept the result.
 
-![The Changes view: changed files and their edits](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/b55ea066ace111f1973852540008be5a.DsV0Q1H2.png)
+![The Changes view: changed files and their edits](https://img.ishelpful.com/workbuddy-global/b55ea066ace111f1973852540008be5a.DsV0Q1H2.png)
 
 ::: warning Note
 - The Changes view is for checking this task's edits. It isn't a backup or a full version history, and edits made by other programs or by hand elsewhere may not show up. In a non-Git workspace it may be empty or limited. Keep your own backups of important files.
@@ -86,7 +86,7 @@ Not every new or changed file counts as an artifact; process files and intermedi
 1. Click the share icon on the right of the file title bar to open the share dialog.
 2. The dialog shows the file name. Pick a destination: **X**, **Facebook**, **Telegram**, **Discord**, **Slack**, **Link** (copy the share link), or **Browser** (open in browser).
 
-![The share dialog: X, Facebook, Telegram, Discord, Slack, Link, Browser](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/c32148a1ace111f1973852540008be5a.C0wgCNHn.png)
+![The share dialog: X, Facebook, Telegram, Discord, Slack, Link, Browser](https://img.ishelpful.com/workbuddy-global/c32148a1ace111f1973852540008be5a.C0wgCNHn.png)
 
 ::: warning Note
 Choosing any sharing method **automatically generates a public link**. Anyone with the link can open the file. Make sure the file contains nothing sensitive before you share it.

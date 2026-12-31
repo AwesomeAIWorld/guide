@@ -65,7 +65,7 @@ Cloud computer is in BETA, and some abilities differ from local tasks. For examp
 
 WorkBuddy's window has four areas:
 
-![The four areas of the WorkBuddy window](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/overview-ui-areas.si-lsnLi.png)
+![The four areas of the WorkBuddy window](https://img.ishelpful.com/workbuddy/overview-ui-areas.si-lsnLi.png)
 
 | Area | What it's for |
 | --- | --- |

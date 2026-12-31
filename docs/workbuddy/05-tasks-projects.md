@@ -10,7 +10,7 @@ title: 管理任务与项目
 
 左侧边栏的任务列表自上而下分为 **置顶**、**最近**、**分组** 三块。单击任务卡片就能回到它的对话和结果页；在已有任务里继续发消息，WorkBuddy 会接着之前的上下文处理——结果不够完整、执行失败要补信息、想在旧结果上扩展，都不必从头新建。
 
-![左侧任务列表：置顶、最近、分组](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/task-management-1.CFj05PCS.png)
+![左侧任务列表：置顶、最近、分组](https://img.ishelpful.com/workbuddy/task-management-1.CFj05PCS.png)
 
 任务多了以后：
 
@@ -35,7 +35,7 @@ title: 管理任务与项目
 - **归档**：暂时不用的任务收起来，之后可在 **系统设置** > **数据管理** 中查看。
 - **永久删除**：删除后从所有设备移除、无法恢复；删运行中的任务会先停止再删除。
 
-![任务行的「⋯」操作菜单](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/task-management-8.BINYYMbp.png)
+![任务行的「⋯」操作菜单](https://img.ishelpful.com/workbuddy/task-management-8.BINYYMbp.png)
 
 要一次处理多个任务：右键任务行选 **批量操作**，勾选后点底部的 **永久删除** 等按钮。批量状态下可用 `X` / `Space` 勾选、`⌘+A` / `Ctrl+A` 全选、`E` 归档、`Delete` 删除（都会先弹确认）。正在运行的任务不能勾选，要等它结束或先停止。
 
@@ -52,7 +52,7 @@ title: 管理任务与项目
 3. 把任务放进分组：直接拖到分组上；或在「⋯」菜单的 **移动到分组** 里选择。不想要了就选 **移出分组**。任务换分组后上下文不变。
 4. 已经在某个分组里工作、又想开一个独立任务：悬停在分组上，点右侧的 **新建任务**，新任务会自动归入该分组。
 
-![为分组关联电脑上的文件夹](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/task-management-12.DJWnWCWd.png)
+![为分组关联电脑上的文件夹](https://img.ishelpful.com/workbuddy/task-management-12.DJWnWCWd.png)
 
 分组的右键菜单里还能 **编辑分组**（改名、增删文件夹）和 **移除分组**——移除只解除分组，不会删除其中的任务和本地文件。
 
@@ -92,7 +92,7 @@ title: 管理任务与项目
 3. 在 **Base Branch（基础分支）** 里选基础分支，默认是本地主分支（如 main）。
 4. 发送指令，等待创建完成（大型项目可能要数十秒到一分钟），Agent 会自动开始执行。
 
-![在分支菜单中开启「本次使用 Worktree」并选择基础分支](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/worktree-task-2.DnmKDCpl.png)
+![在分支菜单中开启「本次使用 Worktree」并选择基础分支](https://img.ishelpful.com/workbuddy/worktree-task-2.DnmKDCpl.png)
 
 系统会在 `~/WorkBuddy/Worktrees` 下建独立目录，并新建 `workbuddy/{基础分支}-{8位随机哈希}` 形式的分支（如 `workbuddy/main-a3f8c2b1`）。这类任务在列表中带 fork 图标，点击分支 Badge 可复制分支名。基础分支创建后不能修改，未提交的改动也不会带进新任务。
 

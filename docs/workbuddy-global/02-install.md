@@ -21,7 +21,7 @@ title: 下载安装与登录
 
 1. 打开 [WorkBuddy AI 官网](https://www.workbuddy.ai/)，在 **Download WorkBuddy** 区域选择 `Windows x64 (ARM64 compatible)`，等待安装包下载完成。
 
-   ![官网 Download WorkBuddy 区域，选择 Windows x64 (ARM64 compatible)](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/b1b26906ac3111f196c6525400074c32.6igChMDJ.png)
+   ![官网 Download WorkBuddy 区域，选择 Windows x64 (ARM64 compatible)](https://img.ishelpful.com/workbuddy-global/b1b26906ac3111f196c6525400074c32.6igChMDJ.png)
 
 2. 双击下载好的安装包，启动安装程序。
 3. 勾选 **我同意此协议**，单击 **下一步**。
@@ -34,7 +34,7 @@ title: 下载安装与登录
 
 1. 打开 [WorkBuddy AI 官网](https://www.workbuddy.ai/)，单击 **下载**。
 
-   ![官网首页单击下载](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/6effeae4ac2f11f1b62a525400380f7d.BzdGkyEn.png)
+   ![官网首页单击下载](https://img.ishelpful.com/workbuddy-global/6effeae4ac2f11f1b62a525400380f7d.BzdGkyEn.png)
 
 2. 在浏览器弹窗里允许下载，等待安装包下载完成。
 3. 双击下载好的 `.dmg` 磁盘映像文件，打开安装窗口。
@@ -54,7 +54,7 @@ Windows 和 Mac 的登录步骤相同：
 3. **已有账号**：切换到 **登录** 页签，用注册时相同的方式登录。
 4. 登录成功后会自动返回客户端，就可以开始用了。
 
-![注册页签：勾选协议后选择 Google、GitHub 或 X 注册](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/039f584fac3211f1a3e5525400df33b8.aPppsFRq.png)
+![注册页签：勾选协议后选择 Google、GitHub 或 X 注册](https://img.ishelpful.com/workbuddy-global/039f584fac3211f1a3e5525400df33b8.aPppsFRq.png)
 
 ::: warning 注意
 必须先勾选「本人确认已阅读并知悉隐私政策、数据处理与安全协议、腾讯云代码助手服务协议」，才能继续注册。

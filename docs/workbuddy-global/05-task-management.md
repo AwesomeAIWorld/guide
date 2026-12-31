@@ -15,7 +15,7 @@ title: 管理任务
 
 每张任务卡片会显示任务标题、当前状态和最近更新时间。
 
-![左侧边栏的「任务」与「空间」列表](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/e1007632ac3611f1973852540008be5a.BwhDgwFi.png)
+![左侧边栏的「任务」与「空间」列表](https://img.ishelpful.com/workbuddy-global/e1007632ac3611f1973852540008be5a.BwhDgwFi.png)
 
 卡片上的状态含义：
 
@@ -39,7 +39,7 @@ title: 管理任务
    - **筛选时间**：全部时间、今天、最近 7 天、最近 30 天
 3. 找完点面板底部的 **重置筛选条件**，恢复查看全部任务。
 
-![筛选面板：按状态、按时间筛选](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/058dbf7cac3711f1973852540008be5a.D32UeQNq.png)
+![筛选面板：按状态、按时间筛选](https://img.ishelpful.com/workbuddy-global/058dbf7cac3711f1973852540008be5a.D32UeQNq.png)
 
 ::: tip 快速找失败的任务
 筛选状态选 **失败**、时间选 **最近 7 天**，就能一眼看到这周哪些任务需要补救。
@@ -62,7 +62,7 @@ title: 管理任务
 | **分享任务** | 把任务分享给其他人 |
 | **删除任务** | 从列表中删除，不再展示 |
 
-![任务卡片「更多」菜单](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/189afd02acce11f1ac0d525400ecee81.QqHmJYty.png)
+![任务卡片「更多」菜单](https://img.ishelpful.com/workbuddy-global/189afd02acce11f1ac0d525400ecee81.QqHmJYty.png)
 
 ::: tip 归档还是删除
 只是不想看到，用 **归档**，以后还能在数据管理里找回；确定不要了再 **删除**。
@@ -75,7 +75,7 @@ title: 管理任务
 3. 点底部的 **删除** 或 **归档**。
 4. 处理完，点操作条右侧的关闭按钮退出批量模式。
 
-![批量操作模式：勾选后删除或归档](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/27d30ce7acce11f196c6525400074c32.BWGkpaeZ.png)
+![批量操作模式：勾选后删除或归档](https://img.ishelpful.com/workbuddy-global/27d30ce7acce11f196c6525400074c32.BWGkpaeZ.png)
 
 ## 5. 管理工作空间
 

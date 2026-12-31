@@ -16,7 +16,7 @@ After signing in you land on the new task page, with a greeting, a mode switch, 
 | **Conversation Area** | The main workspace in the middle: the task title bar, the message list, and the input box |
 | **Results Panel** | The panel on the right, showing artifacts, workspace files, changes, and previews. Use the toggle in the task title bar to expand or collapse it |
 
-![The new task page: sidebar, mode switch, and input box](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/9691e1b0b01b11f18d3852540008be5a.Bvno1l35.png)
+![The new task page: sidebar, mode switch, and input box](https://img.ishelpful.com/workbuddy-global/9691e1b0b01b11f18d3852540008be5a.Bvno1l35.png)
 
 ## 2. Five steps to a task
 
@@ -26,7 +26,7 @@ The new task bar is the single entry point for local tasks. The flow is:
 
 Only "Describe task" is required; everything else can stay on its default.
 
-![The new task bar](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/2765f6a6b73e11f19d60525400370dda.BKZW0qdw.png)
+![The new task bar](https://img.ishelpful.com/workbuddy-global/2765f6a6b73e11f19d60525400370dda.BKZW0qdw.png)
 
 ### Select a mode
 
@@ -49,7 +49,7 @@ Only models that support image input can understand screenshots you paste or ima
 3. If none fits, click **New Workspace**, or click **Open Local Folder** to choose a directory on your computer (pick it in the file picker; no need to type a path).
 4. You can also skip this and start the task directly. WorkBuddy creates a separate directory and generates the results there.
 
-![The Select Workspace panel: search, New Workspace, Open Local Folder](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/55a31389ac3411f1ac0d525400ecee81.Cg5uaHvv.png)
+![The Select Workspace panel: search, New Workspace, Open Local Folder](https://img.ishelpful.com/workbuddy-global/55a31389ac3411f1ac0d525400ecee81.Cg5uaHvv.png)
 
 ::: warning Note
 When working with important material, make a separate folder for the task and put only **copies** of the files to process in it. Keeping separate directories per task type, such as `Invoice Organization`, `Weekly Reports`, and `Photos to Process`, also helps. Default permissions reduce mistakes but don't replace backups.
@@ -91,7 +91,7 @@ At the bottom of the input box is a persistent permission button, shown as **Def
 - **Default Permission**: low-risk steps run automatically. WorkBuddy pauses for your confirmation before writing to sensitive paths, deleting important files or deleting in bulk, running scripts or commands, or accessing the network. If you cancel, that step doesn't run, and you can ask for a safer approach, such as listing the files to delete first.
 - **Allow Full Access**: turn on this toggle from the permission button and a **Confirm allowing full access?** dialog appears. Once confirmed, file operations, terminal commands, and internet access are no longer confirmed step by step.
 
-![The permission button and the Allow Full Access toggle at the bottom of the input box](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy-global/42173ad1b73f11f198a2525400df33b8.IXPMNu2R.png)
+![The permission button and the Allow Full Access toggle at the bottom of the input box](https://img.ishelpful.com/workbuddy-global/42173ad1b73f11f198a2525400df33b8.IXPMNu2R.png)
 
 ::: warning Note
 Full Access is a **global switch**: once on, it applies to every existing and new task in the current app (it does not carry across devices). Use it only briefly in isolated, recoverable environments such as Docker, a virtual machine, or a disposable working directory, and turn it off when you're done.
