@@ -8,7 +8,7 @@ title: 任务对话与查看结果
 
 ## 1. 认识对话区顶部
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/conversation-6.DFW29Ov3.png | 对话区顶部：对话内搜索、分享任务、打开右侧面板 -->
+![对话区顶部：对话内搜索、分享任务、打开右侧面板](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/conversation-6.DFW29Ov3.png)
 
 从左到右依次是：
 
@@ -48,7 +48,7 @@ title: 任务对话与查看结果
 
 对一轮结果不满意时，鼠标悬停在你发过的消息上，会出现 **复制**、**回退**、**编辑**。
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/conversation-rewind-entry.DqdLV2UA.png | 悬停在自己的消息上，出现复制、回退、编辑按钮 -->
+![悬停在自己的消息上，出现复制、回退、编辑按钮](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/conversation-rewind-entry.DqdLV2UA.png)
 
 | 操作 | 效果 |
 | --- | --- |
@@ -97,7 +97,7 @@ title: 任务对话与查看结果
 
 鼠标移到对话流的产物卡片上，或右键卡片，会出现操作菜单：
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/conversation-link-context-menu.Bi45owNT.png | 产物卡片的操作菜单 -->
+![产物卡片的操作菜单](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/conversation-link-context-menu.Bi45owNT.png)
 
 | 菜单项 | 作用 |
 | --- | --- |

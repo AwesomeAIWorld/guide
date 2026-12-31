@@ -18,7 +18,7 @@ Use any of these three ways:
 2. In any scenario, describe what you need and state clearly "web app" (网站应用) or "WeChat Mini Program" (微信小程序).
 3. If you already generated an HTML page, keep going in the same task, for example "add user sign-in and data saving to this page", or "turn it into a WeChat Mini Program".
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/web-app-5.DIdglQlv.png | Select the Code Development capsule on the home page and describe the website -->
+![Select the Code Development capsule on the home page and describe the website](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/web-app-5.DIdglQlv.png)
 
 When describing it, cover three things: who will use it, what they need to do, and whether data must be kept long term. No need to write a technical plan. You can adapt these official examples (kept in the original Chinese, with a gloss below each):
 
@@ -60,7 +60,7 @@ Later, to check data or adjust rules, just describe the business result in the c
 
 To look at the data yourself, click **云服务** (Cloud Services) next to the app title to open the management page. On **数据库** > **数据** (Database > Data) you can **导出 CSV** (Export CSV); on **文件存储** (File Storage) you can **下载** (Download) files.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/webapp-cloud-entry.BYkfGfvj.png | The Cloud Services entry next to the app title -->
+![The Cloud Services entry next to the app title](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/webapp-cloud-entry.BYkfGfvj.png)
 
 ::: warning Note
 - The preview and the published version share the same cloud service, so test entries submitted in preview go into live data. Clean them up before publishing.
@@ -73,7 +73,7 @@ To look at the data yourself, click **云服务** (Cloud Services) next to the a
 2. Before publishing, check that users can sign in, data saves correctly, and each role sees what its permissions allow, and make sure the page holds nothing sensitive that shouldn't be public. Once published, anyone with the link can open it.
 3. For a more memorable link, click **域名设置** (Domain Settings) to the right of **网站链接** (Website Link) in the share panel to change the default domain prefix (the old link stops working immediately, and changes are limited). You can also bind your own domain there if it has an ICP filing with Tencent Cloud: add the TXT and CNAME records shown on the page and verify.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/webapp-publish-share.CYsjb0rG.png | The Share button in the preview toolbar -->
+![The Share button in the preview toolbar](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/webapp-publish-share.CYsjb0rG.png)
 
 ## 5. Publish a WeChat Mini Program
 
@@ -91,7 +91,7 @@ Click **分享** (Share) at the top right of the preview area to start publishin
 2. Scan the QR code with WeChat and follow the WorkBuddy service account, tap "创建试用小程序" (Create trial Mini Program) in it, and complete authorization as prompted.
 3. After the authorization success notice, return to WorkBuddy, click "发布" (Publish), then click the Mini Program code icon to view and share it.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/miniprogram-trial-create.-KpT-eyD.png | Choose Create trial Mini Program in the share panel -->
+![Choose Create trial Mini Program in the share panel](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/miniprogram-trial-create.-KpT-eyD.png)
 
 A trial version can't be converted directly to a release version. For long-term use, bind your own account (WorkBuddy can't register one for you; register on the WeChat Official Accounts Platform first).
 

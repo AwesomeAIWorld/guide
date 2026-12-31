@@ -18,7 +18,7 @@ title: 零代码做网站、小程序并发布
 2. 在任何场景里直接描述需求，并明确写出「网站应用」或「微信小程序」。
 3. 已经生成过 HTML 页面的，在原任务里继续说，例如「为这个页面加入用户登录和数据保存」，或「把它改成微信小程序」。
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/web-app-5.DIdglQlv.png | 首页选择「代码开发」胶囊后描述网站需求 -->
+![首页选择「代码开发」胶囊后描述网站需求](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/web-app-5.DIdglQlv.png)
 
 描述时说清三件事：谁来用、要完成什么操作、数据要不要长期保存。不用写技术方案。可以照这几个原文示例改：
 
@@ -54,7 +54,7 @@ title: 零代码做网站、小程序并发布
 
 要亲自看数据，点应用标题旁的 **云服务** 进入管理页；在 **数据库** > **数据** 页可以 **导出 CSV**，在 **文件存储** 页可以 **下载** 文件。
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/webapp-cloud-entry.BYkfGfvj.png | 应用标题旁的「云服务」入口 -->
+![应用标题旁的「云服务」入口](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/webapp-cloud-entry.BYkfGfvj.png)
 
 ::: warning 注意
 - 预览版和已发布版本共用同一个云服务，预览时提交的测试内容也会进入正式数据，发布前请清理。
@@ -67,7 +67,7 @@ title: 零代码做网站、小程序并发布
 2. 发布前检查：用户能否正常登录、数据是否保存成功、不同角色看到的内容是否符合权限，并确认页面里没有不该公开的敏感信息。发布后，任何拿到链接的人都能访问。
 3. 想让链接好记，在分享面板 **网站链接** 右侧点击 **域名设置** 修改默认域名前缀（原链接会立即失效，次数有限）；也可以在这里绑定已在腾讯云备案的自有域名，按页面提示添加 TXT 和 CNAME 记录并验证即可。
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/webapp-publish-share.CYsjb0rG.png | 预览区工具栏中的「分享」按钮 -->
+![预览区工具栏中的「分享」按钮](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/webapp-publish-share.CYsjb0rG.png)
 
 ## 5. 发布微信小程序
 
@@ -85,7 +85,7 @@ title: 零代码做网站、小程序并发布
 2. 用微信扫码并关注 WorkBuddy 服务号，在服务号中点击「创建试用小程序」，按提示完成授权。
 3. 收到授权成功通知后回到 WorkBuddy，点击「发布」，再点小程序码图标查看并分享。
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/miniprogram-trial-create.-KpT-eyD.png | 分享面板中选择「创建试用版小程序」 -->
+![分享面板中选择「创建试用版小程序」](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/miniprogram-trial-create.-KpT-eyD.png)
 
 试用版不能直接转为正式版，长期运营建议绑定自己的账号（WorkBuddy 不能代注册，需先到微信公众平台注册）。
 

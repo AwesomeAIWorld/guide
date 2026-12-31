@@ -13,9 +13,9 @@ The difference in one line: a **技能** (Skill) gives the AI a tool capability;
 1. In the left sidebar, click **专家·技能·连接器** (Experts · Skills · Connectors) and select the **技能** (Skills) tab. At the top is the **技能市场** (Skill market), sorted into Recommended, SkillHub, and Suites; **已安装** (Installed) holds skills you can call directly in conversations.
 2. Find the skill card you want and click the **+** at its top right. A message at the top of the window confirms the install. Usage and install counts on the cards help you judge popularity, and you can sort by overall, usage, installs, or update at the top right.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/skill-1.BVo7oQ4w.png | The Skills section: Skill market and Installed list -->
+![The Skills section: Skill market and Installed list](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/skill-1.BVo7oQ4w.png)
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/skill-install-plus.Cwc-dxdr.png | Click the + at the top right of a skill card to install it -->
+![Click the + at the top right of a skill card to install it](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/skill-install-plus.Cwc-dxdr.png)
 
 You can also skip browsing and just describe the need in a conversation, for example "find me a skill that can turn web pages into PDFs". WorkBuddy searches the Skill market, lists candidates, and installs the one you confirm (only market skills are supported this way).
 
@@ -72,7 +72,7 @@ When it's done, open the skills panel and you'll see the new skill under **已�
 
 You can also use the interface: **添加技能** (Add skill) > **创建技能** (Create skill), then enter a task description.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/skill-4.Ce9uwHkT.png | Add skill > Create skill: enter a task description -->
+![Add skill > Create skill: enter a task description](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/skill-4.Ce9uwHkT.png)
 
 ::: tip Writing your first skill
 Solve one clear problem first; say exactly when it triggers, where it writes, and what it outputs; start with your most frequent repetitive action.

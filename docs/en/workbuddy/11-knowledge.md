@@ -10,7 +10,7 @@ After this chapter you can put your everyday materials into the WorkBuddy librar
 
 Click **资料库** (Library) in the left sidebar:
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/library-1.BQVKtzxz.png | Library page and its sections on the left -->
+![Library page and its sections on the left](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/library-1.BQVKtzxz.png)
 
 - **最近** (Recent): **最近访问** (Recently opened), **与我共享** (Shared with me), **我的收藏** (Favorites).
 - **来自任务** (From tasks): lists the files you added in conversations and the final outputs of tasks, grouped as "task group > task conversation > related files". Come here to find past outputs; click a task conversation to go back to it.
@@ -37,7 +37,7 @@ The official advice is "project → phase → task"; move anything several peopl
 
 1. Select a space or document in the library tree and click **···** > **添加到任务** (Add to task) (it is also in the **···** at the top right of a document's detail page). Prefer adding a whole folder or space so the Agent gets fuller context.
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/task-add-to-task.ZmtLAs8j.png | Choosing "Add to task" from the library tree menu -->
+   ![Choosing "Add to task" from the library tree menu](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/task-add-to-task.ZmtLAs8j.png)
 
 2. Ask your question or assign the task directly, with no need to explain the background again. Connected ima, Lexiang and Tencent Docs are also searched, the Agent marks which source each piece came from, and you can tell it to search only certain sources.
 3. When the task is done, have the Agent save the new results back to the library so the next analysis can build on them. When you need a file locally, just ask the Agent for a download link (links are temporary; ask again if one expires).
@@ -48,7 +48,7 @@ The Agent uses your account's permissions: what you cannot see, it cannot read e
 
 1. **资料库** > **连接更多** (Library > Connect more), choose **腾讯文档** (Tencent Docs), click **连接** (Connect), and on the authorization page click **通过连接器授权** (Authorize via connector).
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/tencent-doc-2.CZ1TKl8i.png | Tencent Docs authorization page: Authorize via connector -->
+   ![Tencent Docs authorization page: Authorize via connector](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/tencent-doc-2.CZ1TKl8i.png)
 
 2. A browser opens; sign in with WeChat or QQ, tick the agreement and click **同意** (Agree). WorkBuddy can then read, edit and manage the Tencent Docs in your account.
 3. Once connected, the card shows a switch; turn it off to pause the connection.
@@ -92,7 +92,7 @@ Your colleagues can't open a local HTML page's `file://` address; publish it to 
 
 1. Open the HTML page, click the **分享** (Share) icon in the top right, switch to the **发布** (Publish) tab and turn on **发布为网站** (Publish as website).
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/publish-as-website.wn29MtFZ.png | The "Publish as website" switch on the Publish tab of the Share dialog -->
+   ![The "Publish as website" switch on the Publish tab of the Share dialog](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/publish-as-website.wn29MtFZ.png)
 
 2. Copy the link below the switch (on the `workbuddy.link` domain), or share it to WeChat or generate a QR code. The page is also saved to the library.
 3. To let others edit with you, switch to the **邀请协作** (Invite to collaborate) tab; the published link is view-only. When you no longer want to share, turn the switch off.

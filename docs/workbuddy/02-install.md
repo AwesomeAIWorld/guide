@@ -23,7 +23,7 @@ title: 下载安装与登录
 
 1. 打开 WorkBuddy 官网（[workbuddy.cn](https://www.workbuddy.cn)），点击 **立即下载**，选择 Windows。
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/download-page.DZ4QT3Pt.png | 官网下载页，点击立即下载并选择系统 -->
+   ![官网下载页，点击立即下载并选择系统](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/download-page.DZ4QT3Pt.png)
 
 2. 下载完成后双击安装包，启动安装程序。
 3. 勾选 **我同意此协议**，点击 **下一步**。
@@ -43,7 +43,7 @@ title: 下载安装与登录
 3. 双击下载好的 `.dmg` 文件，打开安装窗口。
 4. 把 **WorkBuddy** 图标拖进 **Applications** 文件夹，等待拷贝完成。
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/image-16.BJhX4n6I.png | 把 WorkBuddy 图标拖入 Applications 文件夹 -->
+   ![把 WorkBuddy 图标拖入 Applications 文件夹](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/image-16.BJhX4n6I.png)
 
 5. 推出已挂载的 WorkBuddy 磁盘映像；`.dmg` 不再需要可以删掉。
 6. 从 **启动台**，或按 `Command + 空格` 搜索，打开 WorkBuddy。
@@ -69,7 +69,7 @@ title: 下载安装与登录
 2. 在登录弹窗里勾选《用户服务协议》与《隐私政策》。
 3. 用 **微信扫码** 登录；也可以用 **手机号、邮箱、SSO** 等方式。登录在当前页面完成，不用跳转。
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/login-wechat-qr.Ci-o675k.png | 登录页勾选协议后微信扫码登录 -->
+   ![登录页勾选协议后微信扫码登录](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/login-wechat-qr.Ci-o675k.png)
 
 4. 页面显示登录成功后，回到客户端就能开始用了。
 

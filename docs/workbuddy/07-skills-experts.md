@@ -13,9 +13,9 @@ title: 技能与专家
 1. 在左侧边栏点击 **专家·技能·连接器**，选中 **技能** 页签。上方是 **技能市场**（按推荐、SkillHub、套件分类），**已安装** 里是能直接在对话中调用的技能。
 2. 找到想要的技能卡片，点右上方的 **+** 号，窗口上方提示安装成功即可。卡片上的使用量、安装量可以帮你判断热度，右上角可按综合、使用量、安装量、更新排序。
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/skill-1.BVo7oQ4w.png | 技能板块：技能市场与已安装列表 -->
+![技能板块：技能市场与已安装列表](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/skill-1.BVo7oQ4w.png)
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/skill-install-plus.Cwc-dxdr.png | 点技能卡片右上方的 + 号安装 -->
+![点技能卡片右上方的 + 号安装](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/skill-install-plus.Cwc-dxdr.png)
 
 也可以不去翻市场，直接在对话里说需求，比如「帮我找一个能把网页转成 PDF 的技能」，WorkBuddy 会搜索技能市场、列出候选，确认后完成安装（只支持市场里的技能）。
 
@@ -72,7 +72,7 @@ title: 技能与专家
 
 也可以走界面：**添加技能** > **创建技能**，输入任务描述。
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/skill-4.Ce9uwHkT.png | 添加技能 > 创建技能，输入任务描述 -->
+![添加技能 > 创建技能，输入任务描述](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/skill-4.Ce9uwHkT.png)
 
 ::: tip 写好第一个技能
 先只解决一个明确问题；把何时触发、写到哪里、输出什么说清楚；从最高频的重复动作开始。

@@ -13,7 +13,7 @@ When asking for something, state **what to do + what you have + how you want it*
 - Vague: Tidy up the notes from last meeting.
 - Clear: Turn the meeting notes in `D:/会议纪要/0320产品评审.docx` into a checklist containing: 1) the conclusion for each topic; 2) the owner and due date for each; 3) items that are disputed or unresolved. Output as a table, no preamble.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/tip-01-clear-expression.DsXEpbRf.png | The three parts of a request: what to do, what you have, how you want it -->
+![The three parts of a request: what to do, what you have, how you want it](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/tip-01-clear-expression.DsXEpbRf.png)
 
 ::: tip Not sure where to start
 Ask it first: "I want to do XX. What information do you need from me?" Let it list the inputs to prepare.
@@ -29,7 +29,7 @@ Ask it first: "I want to do XX. What information do you need from me?" Let it li
 
 **Result**: It first shows an old-name/new-name table. Only after you reply "confirm and execute" does it rename, then reports how many were done and which were skipped.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/image-39.CLz1HeVH.png | The comparison table shown before batch renaming -->
+![The comparison table shown before batch renaming](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/image-39.CLz1HeVH.png)
 
 ::: warning Note
 Batch renaming changes files directly. Copy important folders first, or try a few files first; don't batch-process folders containing private data, keys, or credentials. In the default permission mode it asks you before high-risk actions; see [Permissions, Models and Memory](./06-settings).
@@ -65,7 +65,7 @@ Drag an Excel or CSV file into the chat or give its path, and state the metrics,
 
 > Please read this sales data, total sales and profit for each product line by month, create a bar chart and a line chart, and add a paragraph of conclusions.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/image-3.0L6YKmy5.png | Drag the data file into the chat -->
+![Drag the data file into the chat](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/image-3.0L6YKmy5.png)
 
 With no data on hand, do it in two rounds: gather first, then report.
 
@@ -97,7 +97,7 @@ When quality matters, add: "Before delivering, check once more that the structur
 2. Following the "WorkBuddy 原生接入流程" (WorkBuddy native integration) steps on that page, copy the command from step 1, paste it into the WorkBuddy chat, and send. It downloads, parses, and configures automatically.
 3. Once installed, the Tencent Meeting Skill appears in your installed skills list.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/image-18.BPXz_56d.png | Paste the Tencent Meeting Skill install command into the chat -->
+![Paste the Tencent Meeting Skill install command into the chat](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/image-18.BPXz_56d.png)
 
 Then just say:
 

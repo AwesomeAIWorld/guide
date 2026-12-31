@@ -10,7 +10,7 @@ title: 资料库与知识库
 
 点击左侧边栏的 **资料库**：
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/library-1.BQVKtzxz.png | 资料库页面与左侧分区 -->
+![资料库页面与左侧分区](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/library-1.BQVKtzxz.png)
 
 - **最近**：**最近访问**、**与我共享**、**我的收藏**。
 - **来自任务**：按「任务分组 > 任务对话 > 关联文件」列出你在对话里添加的文件和任务最终产物，找回以前的产物就来这里；点任务对话可回到原任务。
@@ -37,7 +37,7 @@ title: 资料库与知识库
 
 1. 在资料库目录中选中空间或文档，点 **···** > **添加到任务**（文档详情页右上方的 **···** 里也有）。优先添加整个目录或空间，Agent 拿到的上下文更完整。
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/task-add-to-task.ZmtLAs8j.png | 在资料库目录菜单中选择「添加到任务」 -->
+   ![在资料库目录菜单中选择「添加到任务」](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/task-add-to-task.ZmtLAs8j.png)
 
 2. 直接提问或布置任务，不用再解释背景。已连接的 ima、乐享、腾讯文档也在检索范围内，Agent 会标明每条内容来自哪个来源，你也可以指定只查某几个来源。
 3. 任务完成后，让 Agent 把新成果存回资料库，下次分析就能接着用。需要拿到本地时，让 Agent 给下载链接即可（临时链接，过期再要）。
@@ -48,7 +48,7 @@ Agent 沿用你的账号权限：你看不到的内容，它也读不到。
 
 1. **资料库** > **连接更多**，选 **腾讯文档**，点 **连接**，在授权页点 **通过连接器授权**。
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/tencent-doc-2.CZ1TKl8i.png | 腾讯文档授权页：通过连接器授权 -->
+   ![腾讯文档授权页：通过连接器授权](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/tencent-doc-2.CZ1TKl8i.png)
 
 2. 浏览器打开后用微信或 QQ 登录，勾选协议点 **同意**。WorkBuddy 将能读取、编辑和管理你账号下的腾讯文档。
 3. 连接后卡片上会出现开关，关掉即可暂停连接。
@@ -92,7 +92,7 @@ Agent 沿用你的账号权限：你看不到的内容，它也读不到。
 
 1. 打开 HTML 页面，点右上角 **分享** 图标，切到 **发布** 页签，打开 **发布为网站**。
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/publish-as-website.wn29MtFZ.png | 分享弹窗「发布」页签中的「发布为网站」开关 -->
+   ![分享弹窗「发布」页签中的「发布为网站」开关](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/publish-as-website.wn29MtFZ.png)
 
 2. 复制开关下方的链接（`workbuddy.link` 域名），或分享到微信、生成二维码。页面同时会保存到资料库。
 3. 想让别人一起改，切到 **邀请协作** 页签；发布链接只能看不能改。不再分享时关掉开关即可。

@@ -65,7 +65,7 @@ WorkBuddy 是腾讯出品的桌面 AI 工作台。你用一句大白话描述需
 
 打开 WorkBuddy 后，界面分成四块：
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/overview-ui-areas.si-lsnLi.png | WorkBuddy 工作界面四个区域标注 -->
+![WorkBuddy 工作界面四个区域标注](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/overview-ui-areas.si-lsnLi.png)
 
 | 区域 | 用来做什么 |
 | --- | --- |

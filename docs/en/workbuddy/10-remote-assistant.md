@@ -26,11 +26,11 @@ You need: WorkBuddy 4.6.4 or later (macOS / Windows), WeChat 8.0.70 or later on 
 
 1. In the Assistant settings list, find **微信助理** (WeChat Assistant) and click **连接** (Connect).
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/assistant-guide-2.DcD5Iv-6.png | WeChat Assistant card and Connect button in Assistant settings -->
+   ![WeChat Assistant card and Connect button in Assistant settings](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/assistant-guide-2.DcD5Iv-6.png)
 
 2. A binding QR code appears; scan it with WeChat on your phone.
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/assistant-guide-3.0uh6r8cH.png | WeChat Assistant binding QR code -->
+   ![WeChat Assistant binding QR code](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/assistant-guide-3.0uh6r8cH.png)
 
 3. When the top right of the card changes to **取消连接** (Disconnect), binding succeeded. If the QR code expires or the scan fails, just generate a new one.
 
@@ -52,7 +52,7 @@ You need: WorkBuddy 4.6.4 or later, and a WeCom account that can create smart bo
 2. Fill in **机器人名称** (Bot name, e.g. "WorkBuddy 助手") and choose which members/departments can use it (in the admin console, click 「保存」 (Save) first).
 3. In the 「API 配置」 (API configuration) area, choose 「使用长连接」 (Use long connection), copy the `Bot ID`, click `点击获取` (Click to get) to obtain the `Secret`, and keep it safe.
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/longlink-bot-credentials.CEJjnqsO.png | Getting the Bot ID and Secret under "Use long connection" in WeCom -->
+   ![Getting the Bot ID and Secret under "Use long connection" in WeCom](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/longlink-bot-credentials.CEJjnqsO.png)
 
 4. Back in WorkBuddy: **设置** > **助理设置** > **企业微信机器人** > **连接** (Settings > Assistant settings > WeCom bot > Connect). Click **更多连接方式** (More connection methods) > **WebSocket 长连接** (WebSocket long connection), enter the Bot ID and Secret, and click Connect.
 5. In WeCom contacts, find the bot under the 「企业创建的」 (Created by organization) group, click 「发消息」 (Send message), and send "你好" (hello). A reply means you are connected.
@@ -74,7 +74,7 @@ You need: a Feishu enterprise account with permission to create apps. There are 
 5. In WorkBuddy's Assistant settings, find **飞书集成** (Feishu integration), enter the App ID, App Secret and Encrypt Key, choose **WebSocket 长连接** (WebSocket long connection; pick this if you are a personal/office user without a public IP), click 「注册」 (Register), and it shows **已连接** (Connected).
 6. Back on the Feishu Open Platform under 「事件与回调」 (Events & callbacks): set the subscription method to 「使用长连接接收事件」 (Receive events via long connection) and click 「验证」 (Verify); it shows 「连接成功」 (Connected).
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/feishu-guide-14.B_poTA-h.png | Feishu Events & callbacks: receive events via long connection -->
+   ![Feishu Events & callbacks: receive events via long connection](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/feishu-guide-14.B_poTA-h.png)
 
 7. Under 「事件配置」 (Event configuration), 「添加事件」 (Add event) → add 「接收消息」 (Receive message); switch to 「回调配置」 (Callback configuration), search for 「卡片回传交互」 (Card action callback) and click 「确认添加」 (Confirm).
 8. Click 「创建版本」 (Create version), enter a version number (e.g. 1.0.0) and a description, then click 「发布」 (Publish). If approval is needed, ask your organization's admin.

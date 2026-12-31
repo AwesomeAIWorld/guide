@@ -26,11 +26,11 @@ title: 远程使唤 WorkBuddy
 
 1. 在助理设置列表中找到 **微信助理**，点 **连接**。
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/assistant-guide-2.DcD5Iv-6.png | 助理设置中的微信助理卡片与「连接」按钮 -->
+   ![助理设置中的微信助理卡片与「连接」按钮](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/assistant-guide-2.DcD5Iv-6.png)
 
 2. 页面出现绑定二维码，用手机微信扫码。
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/assistant-guide-3.0uh6r8cH.png | 微信助理绑定二维码 -->
+   ![微信助理绑定二维码](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/assistant-guide-3.0uh6r8cH.png)
 
 3. 卡片右上角变成 **取消连接**，说明绑定成功。二维码过期或扫码失败，重新生成即可。
 
@@ -52,7 +52,7 @@ Mac 笔记本保持打开并接通电源（合盖使用建议外接显示器）�
 2. 填 **机器人名称**（如「WorkBuddy 助手」），设置可使用的成员/部门（管理员后台需先点「保存」）。
 3. 在「API 配置」区域选「使用长连接」，复制 `Bot ID`，点 `点击获取` 拿到 `Secret` 并保存好。
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/longlink-bot-credentials.CEJjnqsO.png | 企业微信「使用长连接」获取 Bot ID 和 Secret -->
+   ![企业微信「使用长连接」获取 Bot ID 和 Secret](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/longlink-bot-credentials.CEJjnqsO.png)
 
 4. 回到 WorkBuddy：**设置** > **助理设置** > **企业微信机器人** > **连接**，点 **更多连接方式** > **WebSocket 长连接**，填入 Bot ID 和 Secret，点连接。
 5. 在企业微信通讯录「企业创建的」分组下找到机器人，点「发消息」，发一句「你好」，收到回复即接通。
@@ -74,7 +74,7 @@ Mac 笔记本保持打开并接通电源（合盖使用建议外接显示器）�
 5. 在 WorkBuddy 助理设置里找到 **飞书集成**，填入 App ID、App Secret、Encrypt Key，选 **WebSocket 长连接**（没有公网 IP 的个人/办公室用户选它），点「注册」，显示 **已连接**。
 6. 回飞书开放平台「事件与回调」：订阅方式选「使用长连接接收事件」并点「验证」，显示「连接成功」。
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/feishu-guide-14.B_poTA-h.png | 飞书事件与回调：使用长连接接收事件 -->
+   ![飞书事件与回调：使用长连接接收事件](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/feishu-guide-14.B_poTA-h.png)
 
 7. 「事件配置」里「添加事件」→ 添加「接收消息」；切到「回调配置」，搜索「卡片回传交互」并「确认添加」。
 8. 点「创建版本」，填版本号（如 1.0.0）和描述，然后点「发布」。需要审批时找企业管理员。

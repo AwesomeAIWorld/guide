@@ -23,7 +23,7 @@ WorkBuddy won't start on systems that don't meet these requirements.
 
 1. Open the WorkBuddy website ([workbuddy.cn](https://www.workbuddy.cn)), click **立即下载** (Download now), and choose Windows.
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/download-page.DZ4QT3Pt.png | Download page: click Download now and choose your system -->
+   ![Download page: click Download now and choose your system](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/download-page.DZ4QT3Pt.png)
 
 2. When the download finishes, double-click the installer to start it.
 3. Tick **我同意此协议** (I accept the agreement) and click **下一步** (Next).
@@ -43,7 +43,7 @@ WorkBuddy won't start on systems that don't meet these requirements.
 3. Double-click the downloaded `.dmg` file to open the install window.
 4. Drag the **WorkBuddy** icon into the **Applications** folder and wait for the copy to finish.
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/image-16.BJhX4n6I.png | Drag the WorkBuddy icon into the Applications folder -->
+   ![Drag the WorkBuddy icon into the Applications folder](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/image-16.BJhX4n6I.png)
 
 5. Eject the mounted WorkBuddy disk image; delete the `.dmg` if you no longer need it.
 6. Open WorkBuddy from **启动台** (Launchpad), or search for it with `Command + Space`.
@@ -69,7 +69,7 @@ Signing in works the same on every system:
 2. In the sign-in dialog, tick the 《用户服务协议》 (User Service Agreement) and 《隐私政策》 (Privacy Policy).
 3. Sign in with **微信扫码** (scan with WeChat), or use **手机号、邮箱、SSO** (phone number, email, SSO). Everything happens on the same page, no redirects.
 
-   <!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/login-wechat-qr.Ci-o675k.png | Tick the agreements on the sign-in page, then scan with WeChat -->
+   ![Tick the agreements on the sign-in page, then scan with WeChat](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/login-wechat-qr.Ci-o675k.png)
 
 4. Once the page says you're signed in, go back to the app and start working.
 

@@ -18,7 +18,7 @@ Settings opens in its own window and doesn't affect tasks running in the main wi
 
 The permission button sits permanently at the bottom of the input box and shows **默认权限** (Default permissions) by default. Click it to see the explanation, and use the **允许完全访问** (Allow full access) switch to move between the two modes. You can switch even while a task is running, and the change applies to the next operations right away.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/permission-menu.D2eTfMb0.png | Permission entry and status panel at the bottom of the input box -->
+![Permission entry and status panel at the bottom of the input box](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/permission-menu.D2eTfMb0.png)
 
 - **Default permissions** (recommended for daily use): the boundary is this task's **工作空间** (workspace: the folder you chose when creating the task, or the task folder created automatically). Ordinary file operations inside it run directly; writing to sensitive paths, deleting important files or deleting in bulk, running scripts and commands, and network access pause and ask you first.
 - **Allow full access**: turns off those confirmations, so file operations, terminal commands, and internet access all run directly. It applies to **all tasks in the current client** (including ones created later) and doesn't carry over to other devices. To turn it on you must tick the risk acknowledgement and then click **允许完全访问** (Allow full access).
@@ -66,7 +66,7 @@ The model picker offers three modes:
 | **均衡模式** (Balanced) | Most tasks, such as writing documents, analyzing data, and multi-file code changes; pick this when unsure |
 | **极致模式** (Max) | Complex tasks such as cross-module refactoring and multi-step reasoning; a bit slower but more reliable |
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/model-mode.9NY4y8fJ.png | The three modes in the model picker -->
+![The three modes in the model picker](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/model-mode.9NY4y8fJ.png)
 
 A few handy details:
 
@@ -83,7 +83,7 @@ In **设置** (Settings) > **模型** (Models) you can add, edit, and delete cus
 2. To run open-source models on your own machine, use **Ollama** (listens on port 11434 by default). Code and conversations stay on your computer, it works offline, and no API Key is needed.
 3. For a service not in the list, choose **自定义/Custom** and enter the URL, API Key, and model name by hand. If a gateway or proxy changes the path, turn on **自定义协议** (Custom protocol) in the advanced settings.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/model-1.BuUbNA6x.png | Settings > Models: managing custom models -->
+![Settings > Models: managing custom models](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/model-1.BuUbNA6x.png)
 
 Once saved, custom models appear in a custom group in the conversation's model picker. If one is greyed out with a message that the endpoint or API key isn't configured, click **前往配置** (Go to settings) and fill it in.
 
@@ -101,7 +101,7 @@ Memory extracts facts, preferences, relationships, and follow-ups from your conv
 - **Delete**: click the delete icon at the top right to clear the current memory.
 - **Import**: click **开始导入** (Start import), copy the sample prompt into another AI product, paste the result back, and click **添加到记忆** (Add to memory).
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/memory-2.CmT1pEqr.png | Edit and delete icons at the top right of the memory page -->
+![Edit and delete icons at the top right of the memory page](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/memory-2.CmT1pEqr.png)
 
 ::: tip Tip
 Memory is summarized automatically by the model and may be off or out of date, so verify it before relying on it for important decisions. Deleting or turning off memory doesn't retroactively withdraw outputs already produced.

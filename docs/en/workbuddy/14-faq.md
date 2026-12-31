@@ -14,7 +14,7 @@ After reading this, you can troubleshoot WorkBuddy's most common sign-in, displa
 2. Click **开始检测** (Start Check). It checks network, system resources, security software, environment info, and crash logs one by one. Closing the dialog doesn't stop the check.
 3. When done, click **导出报告** (Export Report) or **定位文件** (Locate File) at the bottom of the dialog to get the `.txt` report (already anonymized), and include it when giving feedback.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/self-check.zbT-hAIU.png | The Diagnostic Tool window from the Help menu -->
+![The Diagnostic Tool window from the Help menu](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/self-check.zbT-hAIU.png)
 
 **2. Use the buttons on the error message**
 
@@ -44,7 +44,7 @@ When a task fails, the error message in the conversation comes with action butto
 
 3. **Blocked by security software**: Temporarily quit Huorong, 360 Total Security, Tencent PC Manager, or Windows Security, then try again.
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/%E7%99%BB%E5%BD%95%E5%A2%9E%E5%BC%BAwork.DWixAFfl.png | At sign-in you can choose Open in Browser or Copy Link -->
+![At sign-in you can choose Open in Browser or Copy Link](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/%E7%99%BB%E5%BD%95%E5%A2%9E%E5%BC%BAwork.DWixAFfl.png)
 
 **Update says "检测到应用安装目录下存在用户项目目录" (user project folder detected in the install directory)**: Download the latest installer from the [WorkBuddy website](https://www.workbuddy.cn/#download-section) and install over the existing one.
 
@@ -104,7 +104,7 @@ On 3002 or 3003, WorkBuddy first reconnects automatically and keeps what it has 
 
 Since 5.3.0, WorkBuddy has a built-in network proxy switch. If you're unsure about the options, choose **跟随系统** (Follow System).
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/setting-proxy.BeePFMya.png | Network proxy setting, with the Follow System option -->
+![Network proxy setting, with the Follow System option](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/setting-proxy.BeePFMya.png)
 
 ## Sending feedback
 

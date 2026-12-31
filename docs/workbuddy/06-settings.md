@@ -18,7 +18,7 @@ title: 权限、模型与记忆设置
 
 权限按钮常驻在输入框底部，默认显示 **默认权限**。点它可查看说明，并用 **允许完全访问** 开关在两种模式之间切换，任务运行中也能切，切换后立即对后续操作生效。
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/permission-menu.D2eTfMb0.png | 输入框底部的权限入口与状态面板 -->
+![输入框底部的权限入口与状态面板](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/permission-menu.D2eTfMb0.png)
 
 - **默认权限**（日常推荐）：以本次任务的 **工作空间**（新建任务时选的目录或自动创建的任务目录）为边界，里面的常规文件操作直接执行；写入敏感路径、删除重要文件或批量删除、执行脚本命令、访问网络等操作会先停下来问你。
 - **允许完全访问**：关闭上述确认，文件操作、终端命令、访问互联网都直接执行。它对 **当前客户端的所有任务**（包括之后新建的）生效，不跨设备。开启时要勾选风险确认再点 **允许完全访问**。
@@ -66,7 +66,7 @@ title: 权限、模型与记忆设置
 | **均衡模式** | 写文档、分析数据、多文件代码改动等大多数任务；不确定时选它 |
 | **极致模式** | 跨模块重构、多步骤推理等复杂任务，稍慢但结果更稳定 |
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/model-mode.9NY4y8fJ.png | 模型选择器中的三档模式 -->
+![模型选择器中的三档模式](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/model-mode.9NY4y8fJ.png)
 
 几个顺手的细节：
 
@@ -83,7 +83,7 @@ title: 权限、模型与记忆设置
 2. 想在本机跑开源模型，可用 **Ollama**（默认监听 11434 端口），代码和对话不出本机，离线也能用，不需要 API Key。
 3. 列表里没有的服务，选 **自定义/Custom**，手动填写 URL、API Key 和模型名。网关或代理改过路径时，在高级配置里打开 **自定义协议**。
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/model-1.BuUbNA6x.png | 设置 > 模型：管理自定义模型 -->
+![设置 > 模型：管理自定义模型](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/model-1.BuUbNA6x.png)
 
 保存后，自定义模型会出现在对话模型选择器的自定义分组里。如果显示置灰并提示未配置接口地址或 API key，点 **前往配置** 补全即可。
 
@@ -101,7 +101,7 @@ API Key 只保存在本地，不要分享给他人。自定义模型产生的费
 - **删除**：点右上角删除图标清空当前记忆。
 - **导入**：点 **开始导入**，把示例提示词复制到其他 AI 产品里，再把结果粘贴回来，点 **添加到记忆**。
 
-<!-- IMG: https://download.codebuddy.cn/web/docs/92491a1d277e1fd41aeec3b7d6dcf5bc259f8f94/docs/static/memory-2.CmT1pEqr.png | 记忆页右上角的编辑与删除图标 -->
+![记忆页右上角的编辑与删除图标](https://pub-228e8981d5724f3988914f497f86ccda.r2.dev/workbuddy/memory-2.CmT1pEqr.png)
 
 ::: tip 提示
 记忆由模型自动概括，可能有偏差或过时，做重要判断前先核验。删除或关闭记忆后，已生成的输出不会被追溯撤回。
