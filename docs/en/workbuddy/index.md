@@ -30,3 +30,5 @@ WorkBuddy is a desktop AI agent workbench from Tencent Cloud's CodeBuddy team. I
 | [FAQ and error codes](./14-faq) | Fixing common problems |
 
 Official docs (Chinese): [workbuddy.cn/docs](https://www.workbuddy.cn/docs/workbuddy/Overview)
+
+Developers who want to publish skills, connectors, experts, or Buddy apps on WorkBuddy, see the [WorkBuddy Developer (Open Platform) guide](/en/workbuddy-dev/).

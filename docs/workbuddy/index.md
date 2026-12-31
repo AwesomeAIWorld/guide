@@ -30,3 +30,5 @@ WorkBuddy 是腾讯云 CodeBuddy 团队推出的桌面 AI 智能体工作台，�
 | [常见问题与错误码](./14-faq) | 高频问题排查 |
 
 官方文档：[workbuddy.cn/docs](https://www.workbuddy.cn/docs/workbuddy/Overview)
+
+开发者想在 WorkBuddy 上架技能、连接器、专家或 Buddy 应用，请看 [WorkBuddy 开发者（开放平台）教程](/workbuddy-dev/)。
