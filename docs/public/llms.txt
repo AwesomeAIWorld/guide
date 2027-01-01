@@ -41,6 +41,26 @@ Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.t
 - [自托管并让桌面端连上](https://guide.ishelpful.com/multica/13-self-host)
 - [常见问题与排障](https://guide.ishelpful.com/multica/14-faq)
 
+### Muse（Meta）
+
+- [Muse（Meta）](https://guide.ishelpful.com/muse/): 基于 Meta 帮助中心官方文章的 Muse 上手教程：对话与记忆、提醒与定时任务、连接器、网页浏览、审批、Spaces、Muse 邮箱、打电话、Mac、Home Link、订阅与隐私。
+- [Muse 是什么、在哪能用](https://guide.ishelpful.com/muse/01-overview)
+- [开始使用：登录、对话、侧聊与语音](https://guide.ishelpful.com/muse/02-get-started)
+- [个性、身份与记忆](https://guide.ishelpful.com/muse/03-personality-memory)
+- [提醒与定时任务](https://guide.ishelpful.com/muse/04-reminders)
+- [连接器：接入 Gmail、日历与自定义服务](https://guide.ishelpful.com/muse/05-connectors)
+- [网页浏览、Chrome 扩展与代你购物](https://guide.ishelpful.com/muse/06-browser-payments)
+- [权限、审批与监控](https://guide.ishelpful.com/muse/07-approvals)
+- [技能与产物](https://guide.ishelpful.com/muse/08-skills-artifacts)
+- [Spaces：做自己的小应用并分享](https://guide.ishelpful.com/muse/09-spaces)
+- [Muse 邮箱与 Muse Mail](https://guide.ishelpful.com/muse/10-email)
+- [让 Muse 替你打电话](https://guide.ishelpful.com/muse/11-phone-calls)
+- [在 Mac 上让 Muse 操作电脑](https://guide.ishelpful.com/muse/12-mac)
+- [Muse Home Link 设备设置](https://guide.ishelpful.com/muse/13-home-link)
+- [订阅方案与额外 token](https://guide.ishelpful.com/muse/14-subscription-tokens)
+- [隐私、安全与数据管理](https://guide.ishelpful.com/muse/15-privacy-data)
+- [常见问题](https://guide.ishelpful.com/muse/16-faq)
+
 ### Orca
 
 - [Orca](https://guide.ishelpful.com/orca/): 开源桌面 IDE，在相互隔离的 git worktree 中并排运行 Claude Code、Codex、Gemini CLI 等多个 AI 编程智能体。
@@ -76,6 +96,27 @@ Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.t
 - [零代码做网站、小程序并发布](https://guide.ishelpful.com/workbuddy/12-build-apps)
 - [实战案例与上手技巧](https://guide.ishelpful.com/workbuddy/13-practice)
 - [常见问题与错误码](https://guide.ishelpful.com/workbuddy/14-faq)
+
+### WorkBuddy 开发者（开放平台）
+
+- [WorkBuddy 开发者（开放平台）](https://guide.ishelpful.com/workbuddy-dev/): 基于 WorkBuddy 开放平台官方文档的开发者实操教程：开发并上架技能、连接器、专家、专家团、Buddy 应用，接入第三方应用、分享能力与 Open API。
+- [开放平台能做什么](https://guide.ishelpful.com/workbuddy-dev/01-overview)
+- [入驻认证与开发者信息](https://guide.ishelpful.com/workbuddy-dev/02-onboarding)
+- [开发并上架技能](https://guide.ishelpful.com/workbuddy-dev/03-skill)
+- [连接器入门：选方案与准备包](https://guide.ishelpful.com/workbuddy-dev/04-connector-basics)
+- [MCP + Skill 接入](https://guide.ishelpful.com/workbuddy-dev/05-connector-mcp)
+- [CLI + Skill 接入与发布](https://guide.ishelpful.com/workbuddy-dev/06-connector-cli)
+- [开发专家](https://guide.ishelpful.com/workbuddy-dev/07-expert)
+- [开发专家团](https://guide.ishelpful.com/workbuddy-dev/08-expert-team)
+- [Buddy 应用：配置与发布](https://guide.ishelpful.com/workbuddy-dev/09-buddy-app)
+- [Buddy 应用：授权给企业](https://guide.ishelpful.com/workbuddy-dev/10-buddy-app-enterprise)
+- [第三方应用：硬件接入、积分兑换与用户授权](https://guide.ishelpful.com/workbuddy-dev/11-third-party-apps)
+- [Open API：授权、个人资料与本地助理](https://guide.ishelpful.com/workbuddy-dev/12-openapi)
+- [Open API：云端任务、产物与兑换码](https://guide.ishelpful.com/workbuddy-dev/13-openapi-cloud)
+- [分享到 WorkBuddy：注册应用与 PC 端接入](https://guide.ishelpful.com/workbuddy-dev/14-share-pc)
+- [分享到 WorkBuddy：移动端 SDK 与签名](https://guide.ishelpful.com/workbuddy-dev/15-share-mobile)
+- [开发者公约与批量评测](https://guide.ishelpful.com/workbuddy-dev/16-rules-evaluation)
+- [收入变现与运营数据](https://guide.ishelpful.com/workbuddy-dev/17-monetization-data)
 
 ### WorkBuddy（海外版）
 
@@ -129,6 +170,26 @@ Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.t
 - [Self-Host and Connect Desktop](https://guide.ishelpful.com/en/multica/13-self-host)
 - [FAQ and Troubleshooting](https://guide.ishelpful.com/en/multica/14-faq)
 
+### Muse (Meta)
+
+- [Muse (Meta)](https://guide.ishelpful.com/en/muse/): A hands-on Muse guide based on official Meta Help Center articles - chat and memory, reminders and scheduled tasks, Connectors, web browsing, approvals, Spaces, Muse email, phone calls, Mac, Home Link, subscriptions, and privacy.
+- [What Muse is and where it's available](https://guide.ishelpful.com/en/muse/01-overview)
+- [Get started: sign in, chat, side chats, and voice](https://guide.ishelpful.com/en/muse/02-get-started)
+- [Personality, identity, and memory](https://guide.ishelpful.com/en/muse/03-personality-memory)
+- [Reminders and scheduled tasks](https://guide.ishelpful.com/en/muse/04-reminders)
+- [Connectors: Gmail, calendars, and custom services](https://guide.ishelpful.com/en/muse/05-connectors)
+- [Web browsing, the Chrome extension, and shopping](https://guide.ishelpful.com/en/muse/06-browser-payments)
+- [Permissions, approvals, and monitoring](https://guide.ishelpful.com/en/muse/07-approvals)
+- [Skills and artifacts](https://guide.ishelpful.com/en/muse/08-skills-artifacts)
+- [Spaces: build and share your own mini-apps](https://guide.ishelpful.com/en/muse/09-spaces)
+- [Muse email and Muse Mail](https://guide.ishelpful.com/en/muse/10-email)
+- [Have Muse make phone calls](https://guide.ishelpful.com/en/muse/11-phone-calls)
+- [Let Muse use your Mac](https://guide.ishelpful.com/en/muse/12-mac)
+- [Set up Muse Home Link](https://guide.ishelpful.com/en/muse/13-home-link)
+- [Subscriptions and additional tokens](https://guide.ishelpful.com/en/muse/14-subscription-tokens)
+- [Privacy, security, and data management](https://guide.ishelpful.com/en/muse/15-privacy-data)
+- [FAQ](https://guide.ishelpful.com/en/muse/16-faq)
+
 ### Orca
 
 - [Orca](https://guide.ishelpful.com/en/orca/): An open-source desktop IDE that runs multiple AI coding agents such as Claude Code, Codex, and Gemini CLI side by side in isolated git worktrees.
@@ -164,6 +225,27 @@ Full text of every tutorial in one file: https://guide.ishelpful.com/llms-full.t
 - [Build and Publish Websites and Mini Programs Without Code](https://guide.ishelpful.com/en/workbuddy/12-build-apps)
 - [Hands-on Cases and Tips](https://guide.ishelpful.com/en/workbuddy/13-practice)
 - [FAQ and Error Codes](https://guide.ishelpful.com/en/workbuddy/14-faq)
+
+### WorkBuddy Developer (Open Platform)
+
+- [WorkBuddy Developer (Open Platform)](https://guide.ishelpful.com/en/workbuddy-dev/): A hands-on developer guide based on the official WorkBuddy Open Platform docs - build and publish skills, connectors, experts, expert teams, and Buddy apps, and integrate third-party apps, sharing, and the Open API.
+- [What the Open Platform Can Do](https://guide.ishelpful.com/en/workbuddy-dev/01-overview)
+- [Verification and Developer Profile](https://guide.ishelpful.com/en/workbuddy-dev/02-onboarding)
+- [Build and Publish a Skill](https://guide.ishelpful.com/en/workbuddy-dev/03-skill)
+- [Connector Basics: Choose an Approach and Prepare the Package](https://guide.ishelpful.com/en/workbuddy-dev/04-connector-basics)
+- [MCP + Skill Integration](https://guide.ishelpful.com/en/workbuddy-dev/05-connector-mcp)
+- [CLI + Skill Integration and Release](https://guide.ishelpful.com/en/workbuddy-dev/06-connector-cli)
+- [Build an Expert](https://guide.ishelpful.com/en/workbuddy-dev/07-expert)
+- [Build an Expert Team](https://guide.ishelpful.com/en/workbuddy-dev/08-expert-team)
+- [Buddy Apps: Configure and Publish](https://guide.ishelpful.com/en/workbuddy-dev/09-buddy-app)
+- [Buddy Apps: License to Enterprises](https://guide.ishelpful.com/en/workbuddy-dev/10-buddy-app-enterprise)
+- [Third-Party Apps: Hardware, Points Redemption, and User Authorization](https://guide.ishelpful.com/en/workbuddy-dev/11-third-party-apps)
+- [Open API: Auth, Profile, and Local Assistant](https://guide.ishelpful.com/en/workbuddy-dev/12-openapi)
+- [Open API: Cloud Tasks, Artifacts, and Redemption](https://guide.ishelpful.com/en/workbuddy-dev/13-openapi-cloud)
+- [Share to WorkBuddy: Register an App and Integrate on PC](https://guide.ishelpful.com/en/workbuddy-dev/14-share-pc)
+- [Share to WorkBuddy: Mobile SDKs and Signing](https://guide.ishelpful.com/en/workbuddy-dev/15-share-mobile)
+- [Developer Code of Conduct and Batch Evaluation](https://guide.ishelpful.com/en/workbuddy-dev/16-rules-evaluation)
+- [Monetization and Operations Data](https://guide.ishelpful.com/en/workbuddy-dev/17-monetization-data)
 
 ### WorkBuddy (Global)
 
